@@ -8,8 +8,8 @@
   - 検索結果が17件とかしかなくても10ページ目までページ移動できてしまいます。
   - 次のバージョンで修正します。
 
-- **「Beatmap Online via beatsaver」画面で検索ボックス![SearchBox](https://github.com/ranmd9a/beatlist/wiki/images/searchbox.png)(SearchBox) の×ボタンを押して**  
-  **検索文字列を削除すると、それ以降検索ボックスが空にも関わらず "null"という文字列で検索が行われます。**
+- **「Beatmap Online via beatsaver」画面で検索ボックス![SearchBox](https://github.com/ranmd9a/beatlist/wiki/images/searchbox.png)の×ボタンを押して検索文字列を削除すると、**  
+  **それ以降検索ボックスが空にも関わらず "null"という文字列で検索が行われます。**
   - 次のバージョンで修正します。
   - いったん beatlist を終了して開きなおすと元に戻ります。
 
