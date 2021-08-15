@@ -13,6 +13,9 @@
   - 次のバージョンで修正します。
   - いったん beatlist を終了して開きなおすと元に戻ります。
 
+- **「Beatmap Online via beatsaver」画面で検索ボックスが空の場合、![Latest](https://github.com/ranmd9a/beatlist/wiki/images/latest.png)(Latest) を指定していても ![Search](https://github.com/ranmd9a/beatlist/wiki/images/search.png)(Relevance)での検索結果が表示されることがあります。**
+  - 次のバージョンで修正します。
+
 - **playlist に beatsaver.com から取得できない曲が含まれている場合、「Settings」画面の「xx beatmaps inside some playlists are invalid.」に表示されるエラーが2重にカウントされます。**
   - 次のバージョンで修正します。
 
