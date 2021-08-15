@@ -1,6 +1,10 @@
-# beatlist (作成中)
+# beatlist (draft)
 
 ## 既知の不具合
+### v1.2.6-beta2
+(未発見)
+<br>
+
 ### v1.2.6-beta
 - **「Beatmap Online via beatsaver」画面で ![Search](https://github.com/ranmd9a/beatlist/wiki/images/search.png)(Search) ![Latest](https://github.com/ranmd9a/beatlist/wiki/images/latest.png)(Latest)で検索した場合、固定で 1-200件のデータが常にある想定にしています。**  
   ※beatsaver.com の仕様変更で検索結果の件数が取れなくなったため。
@@ -21,21 +25,7 @@
 
 - **「My Playlists」画面で playlist を選択し、それに含まれる曲の一覧を表示した場合、beatsaver.com から消された曲は CustomLevels ディレクトリに存在していても表示されません。**
   - v1.2.5 で修正したつもりでしたがバグってました。
-  - 次のバージョンで修正します。ただし、修正したとしても曲の指定に hash でなく key を指定している playlist は表示できません。  
-     **OK**
-     ```json
-      {
-          "songName": "xxxx",
-          "hash": "EC09852C974341516030D69776322DA85F9BF539"
-      },
-     ```
-     **NG** (key は beatsaver.com にしかないので beatsaver.com から削除されているとローカルにある曲と紐づけできず表示できない)
-     ```json
-      {
-          "songName": "xxxx",
-          "key": "360f"
-      },
-     ```
+  - 次のバージョンで修正します。ただし、下記制限事項も参照のこと。
 
 ## 制限事項
 - **「Beatmap Online via beatsaver」画面で ![Search](https://github.com/ranmd9a/beatlist/wiki/images/search.png)(Search)を選択して検索を実行し、2ページ目に移動すると**  
@@ -46,6 +36,26 @@
   - key (bsr)の値は beatsaver.com から取得できない限りわからない情報なので表示できません。
   - 同様に beatsaver.com にしかない情報(Down Votes, Up Votes, Rating, Downloads, Plays, Uploaded) は表示できません(0 または Invalid Date表示)。
   - 「>」を押して出てくる「Beatmap information」画面は表示できません。
+- **「My Playlists」画面で、beatsaver.com から消された曲は CustomLevels ディレクトリに存在している曲は表示できるようにしたつもりですが以下の制限があります。(v1.2.6-beta2 以降)**
+  - 曲の指定に hash でなく key を指定している playlist では、CustomLevels ディレクトリに存在していても削除された曲の表示はできません。  
+     **OK**
+     ```json
+      {
+          "songName": "xxxx",
+          "hash": "e88b93c321add01fb43e8b1a705ee3eac17a8fbb"
+      },
+     ```
+     **NG**  
+     ※key は beatsaver.com にしかないので beatsaver.com から削除されているとローカルにある曲と紐づけできず表示できない
+     ```json
+      {
+          "songName": "xxxx",
+          "key": "2ccb"
+      },
+     ```
+  - 「>」を押して出てくる「Beatmap information」画面は表示できません。
+  - v1.2.4 では playlist に記載された曲の一括ダウンロードが可能でしたが beatsaver.com に負荷がかかるので無効にしています。
+   - 別途 ModAssistant かゲーム内部Mod の PlaylistManager を使用してください。
 
 ## beatlist の挙動について
 - 調べ切れていないので以下の内容は間違っているかもしれません。
