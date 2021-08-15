@@ -2,15 +2,15 @@
 
 ## 既知の不具合
 - v1.2.6-beta
-  - 「Beatmap Online via beatsaver」画面で「Search」「Latest」で検索した場合、固定で 1-200件のデータが常にある想定にしています。  
+  - 「Beatmap Online via beatsaver」画面で ![Search](https://github.com/ranmd9a/beatlist/wiki/images/search.png)「Search」![Latest](https://github.com/ranmd9a/beatlist/wiki/images/latest.png)「Latest」で検索した場合、固定で 1-200件のデータが常にある想定にしています。  
     ※beatsaver.com の仕様変更で検索結果の件数が取れなくなったため。
     - 検索結果が何万件とあったとしても10ページ目までしか表示できません。
     - 検索結果が17件とかしかなくても10ページ目までページ移動できてしまいます。
     - 次のバージョンで修正します。
-  - 「Beatmap Online via beatsaver」画面で「Search」を選択して検索を実行し、2ページ目に移動すると1ページ目に出ていた曲が再度出てくることがありますが  
-    それは beatsaver.com の仕様のようです。(2021/08/14時点)
+  - 「Beatmap Online via beatsaver」画面で ![Search](https://github.com/ranmd9a/beatlist/wiki/images/search.png)「Search」を選択して検索を実行し、2ページ目に移動すると1ページ目に出ていた曲が  
+    再度出てくることがありますが、それは beatsaver.com の仕様のようです。(2021/08/14時点)
     - beatsaver.com でソート方法を「Relevance」にして検索し画面をスクロールさせると、同様に同じ曲が出てきます。
-    - 「Latest」を選択してから検索すると大丈夫のようです。
+    - ![Latest](https://github.com/ranmd9a/beatlist/wiki/images/latest.png)「Latest」を選択してから検索すると大丈夫のようです。
   - 「Saved Beatmaps」画面では beatsaver.com から消されていてもローカルにある曲は表示できるようにしたつもりですが以下の制限があります。
     - key (bsr)の値は beatsaver.com から取得できない限りわからないので表示できません。
     - beatsaver.com にしかない情報(Down Votes, Up Votes, Rating, Downloads) は表示できないので固定で 0 が表示されます。
