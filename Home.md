@@ -32,11 +32,11 @@
   **1ページ目に出ていた曲が再度出てくることがありますが、それは beatsaver.com の仕様のようです。(2021/08/14時点)**
   - beatsaver.com でソート方法を「Relevance」にして検索し画面をスクロールさせると、同様に同じ曲が出てきます。
   - ![Latest](https://github.com/ranmd9a/beatlist/wiki/images/latest.png)(Latest)を選択してから検索すると大丈夫のようです。
-- **「Saved Beatmaps」画面で、beatsaver.com から消されていてもローカルにある曲は表示できるようにしたつもりですが以下の制限があります。**
+- **「Saved Beatmaps」画面で、beatsaver.com から消されていても CustomLevels ディレクトリに存在している曲は表示できるようにしたつもりですが以下の制限があります。**
   - key (bsr)の値は beatsaver.com から取得できない限りわからない情報なので表示できません。
   - 同様に beatsaver.com にしかない情報(Down Votes, Up Votes, Rating, Downloads, Plays, Uploaded) は表示できません(0 または Invalid Date表示)。
   - 「>」を押して出てくる「Beatmap information」画面は表示できません。
-- **「My Playlists」画面で、beatsaver.com から消された曲は CustomLevels ディレクトリに存在している曲は表示できるようにしたつもりですが以下の制限があります。(v1.2.6-beta2 以降)**
+- **「My Playlists」画面で、beatsaver.com から消されていても CustomLevels ディレクトリに存在している曲は表示できるようにしたつもりですが以下の制限があります。(v1.2.6-beta2 以降)**
   - 曲の指定に hash でなく key を指定している playlist では、CustomLevels ディレクトリに存在していても削除された曲の表示はできません。  
      **OK**
      ```json
@@ -54,8 +54,9 @@
       },
      ```
   - 「>」を押して出てくる「Beatmap information」画面は表示できません。
-  - v1.2.4 では playlist に記載された曲の一括ダウンロードが可能でしたが beatsaver.com に負荷がかかるので無効にしています。
-   - 別途 ModAssistant かゲーム内部Mod の PlaylistManager を使用してください。
+
+- **v1.2.4 では playlist に記載された曲の一括ダウンロードが可能でしたが beatsaver.com に負荷がかかるので無効にしています。**
+  - 別途 ModAssistant かゲーム内部Mod の PlaylistManager を使用してください。
 
 ## beatlist の挙動について
 - 調べ切れていないので以下の内容は間違っているかもしれません。
