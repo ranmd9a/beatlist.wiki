@@ -7,7 +7,7 @@
 
 ### v1.2.6-beta
 - **「Beatmap Online via beatsaver」画面で ![Search](https://github.com/ranmd9a/beatlist/wiki/images/search.png)(Search) ![Latest](https://github.com/ranmd9a/beatlist/wiki/images/latest.png)(Latest)で検索した場合、固定で 1-200件のデータが常にある想定にしている。**  
-  ※beatsaver.com の仕様変更で検索結果の件数が取れなくなったため。
+  ※beatsaver.com の仕様変更で検索結果の件数が取れなくなったため。暫定対応としてそういう挙動にしています。
   - 検索結果が何万件とあったとしても10ページ目までしか表示できません。
   - 検索結果が17件とかしかなくても10ページ目までページ移動できてしまいます。
   - 次のバージョンで修正します。→ v1.2.6-beta2 で修正済
