@@ -29,8 +29,8 @@
      ```
 
 ## 制限事項
-- **「Beatmap Online via beatsaver」画面で ![Search](https://github.com/ranmd9a/beatlist/wiki/images/search.png)(Search)を選択して検索を実行し、2ページ目に移動すると1ページ目に出ていた曲が**  
-  **再度出てくることがありますが、それは beatsaver.com の仕様のようです。(2021/08/14時点)**
+- **「Beatmap Online via beatsaver」画面で ![Search](https://github.com/ranmd9a/beatlist/wiki/images/search.png)(Search)を選択して検索を実行し、2ページ目に移動すると**  
+  **1ページ目に出ていた曲が再度出てくることがありますが、それは beatsaver.com の仕様のようです。(2021/08/14時点)**
   - beatsaver.com でソート方法を「Relevance」にして検索し画面をスクロールさせると、同様に同じ曲が出てきます。
   - ![Latest](https://github.com/ranmd9a/beatlist/wiki/images/latest.png)(Latest)を選択してから検索すると大丈夫のようです。
 - **「Saved Beatmaps」画面で、beatsaver.com から消されていてもローカルにある曲は表示できるようにしたつもりですが以下の制限があります。**
