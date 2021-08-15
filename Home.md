@@ -58,4 +58,14 @@
 
 - **v1.2.4 では playlist に記載された曲の一括ダウンロードが可能でしたが beatsaver.com に負荷がかかるので無効にしています。**
   - 別途 ModAssistant かゲーム内部Mod の PlaylistManager を使用してください。
+     - ModAssistant の場合
+        1. ModAssistant の [Options] 画面を開く
+        2. [Tools] の [Install Playlist] ボタンを押して json/bplist ファイルを選択  
+        少し待つと json/bplist ファイルが＜BeatSaberインストールディレクトリ＞\Playlists ディレクトリにコピーされ、  
+        playlist に含まれている曲が ＜BeatSaberインストールディレクトリ＞\Beat Saber_Data\CustomLevels ディレクトリにダウンロードされます。  
+    　※beatsaver.com から消されてたら failed とか表示されますがそれ以外の曲はDLできているはず
 
+     - PlaylistManager の場合
+        1. ＜BeatSaberインストールディレクトリ＞\Playlists ディレクトリに json/bplist ファイルを配置
+        2. BeatSaber を起動
+        3. ゲーム内で該当 playlist のアイコンを選択すると「DOWNLOAD ALL SONGS」というボタンが表示されるので押して待つ
