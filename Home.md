@@ -13,7 +13,7 @@
     - ![Latest](https://github.com/ranmd9a/beatlist/wiki/images/latest.png)(Latest)を選択してから検索すると大丈夫のようです。
   - 「Saved Beatmaps」画面では beatsaver.com から消されていてもローカルにある曲は表示できるようにしたつもりですが以下の制限があります。
     - key (bsr)の値は beatsaver.com から取得できない限りわからない情報なので表示できません。
-    - beatsaver.com にしかない情報(Down Votes, Up Votes, Rating, Downloads, Plays) は表示できないので固定で 0 が表示されます。
+    - 同様に beatsaver.com にしかない情報(Down Votes, Up Votes, Rating, Downloads, Plays, Uploaded) は表示できません(0 または Invalid Date表示)。
     - 「>」を押して出てくる「Beatmap information」画面は表示できません。
 
 ## beatlist の挙動について
