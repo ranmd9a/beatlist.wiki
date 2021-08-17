@@ -69,3 +69,34 @@
         1. ＜BeatSaberインストールディレクトリ＞\Playlists ディレクトリに json/bplist ファイルを配置
         2. BeatSaber を起動
         3. ゲーム内で該当 playlist のアイコンを選択すると「DOWNLOAD ALL SONGS」というボタンが表示されるので押して待つ
+
+## オリジナル版からの ranmd9a版の変更点
+そのうち CHANGELOG.md に転記します。
+
+### Improvement
+- beatsaver.com の新APIに対応
+  - それに伴い [Beatmap Online via beatsaver]画面の最終ページへの移動ボタンを削除
+  - [Beatmap Online via beatsaver]画面の Hot, Download, Plays, Rating ボタンを削除 (新APIに存在しない、または実装未修正のため)
+- [Saved Beatmaps]画面、[My Playlists]画面で、beatsaver.com から削除された(あるいは beatsaver.com が落ちていて情報が取得できなかった)曲は  
+  CustomLevels 以下にダウンロード済みでも表示されないのを修正。
+  - [制限事項](https://github.com/ranmd9a/beatlist/wiki#%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85)も参照のこと。
+- [Settings]画面で[CLEAR CACHE]をしたあと[UPDATE LIBRARY]を実行した際に、2021/04時点の beatsaver.com の譜面情報(約4万件)をキャッシュとして  
+  読み込む処理を追加
+  - オリジナルの beatlist が CustomLevels 以下に存在する曲すべて beatsaver.com に問い合わせを行うようになっているので(key/idを取得するため?)  
+    1万件あったら1万回 beatsaver.com に問い合わせが行われます。それを避けるため。
+  - 2021/04時点のキャッシュなので [Saved Beatmaps]画面や [My Playlists]画面に表示される UpVote, DownVote, Downloads などの値は  
+    最新の値と異なる可能性があります。  
+    最新の値は[Beatmap Online via beatsaver]画面で検索して確認するか beatsaver.com で確認してください。
+
+### Bug Fixes
+- ダウンロードした zip ファイルがロックされたままになり「`Couldn't extract beatmap. [undefined]: undefined`」エラーになることがあるのを修正
+  - ※2021/08/17時点で新APIでは beatsaver.com からの譜面ダウンロードを禁止されていないようですが、旧APIのようにある日突然ダウンロード  
+    できなくなる可能性があります。その場合、こちらではどうしようもないのであきらめてください。
+- beatsaver.com からダウンロードした zip ファイルが「`%APPDATA%\..\Local\Temp`」以下に残ったままになることがあるのを修正
+  - ただしエラーが起きた時は削除されないかもしれません。
+
+### Others
+- [Home]画面の変更履歴表示を無効化 (復活させるかどうかは未定)
+- [制限事項](https://github.com/ranmd9a/beatlist/wiki#%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85)にも記載の通り、[My Playlists]画面の一括ダウンロード機能を無効化。
+  - beatsaver.com に負荷がかかるのを避けるため。旧APIのように beatsaver.com からのダウンロードが禁止されては無意味なので。
+  - 一括ダウンロードの代替手段については制限事項を参照。
