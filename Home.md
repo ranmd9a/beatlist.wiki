@@ -69,6 +69,8 @@
         1. ＜BeatSaberインストールディレクトリ＞\Playlists ディレクトリに json/bplist ファイルを配置
         2. BeatSaber を起動
         3. ゲーム内で該当 playlist のアイコンを選択すると「DOWNLOAD ALL SONGS」というボタンが表示されるので押して待つ
+- **オリジナルの v1.2.x でメモリ使用量が急増することがある不具合は修正出来ていません。**
+  - 調査中
 
 ## オリジナル版からの ranmd9a版の変更点
 そのうち CHANGELOG.md に転記します。
