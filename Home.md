@@ -84,8 +84,7 @@
   - [制限事項](https://github.com/ranmd9a/beatlist/wiki#%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85)も参照のこと。
 - [Settings]画面で[CLEAR CACHE]をしたあと[UPDATE LIBRARY]を実行した際に、2021/04時点の beatsaver.com の譜面情報(約4万件)をキャッシュとして  
   読み込む処理を追加
-  - オリジナルの beatlist が CustomLevels 以下に存在する曲すべて beatsaver.com に問い合わせを行うようになっているので(key/idを取得するため?)  
-    1万件あったら1万回 beatsaver.com に問い合わせが行われます。それを避けるため。
+  - オリジナルの beatlist が CustomLevels 以下に存在する曲すべて beatsaver.com に問い合わせを行うようになっているので(key/idを取得するため?) 1万件あったら1万回 beatsaver.com に問い合わせが行われます。それを避けるため。
   - 2021/04時点のキャッシュなので [Saved Beatmaps]画面や [My Playlists]画面に表示される UpVote, DownVote, Downloads などの値は  
     最新の値と異なる可能性があります。  
     最新の値は[Beatmap Online via beatsaver]画面で検索して確認するか beatsaver.com で確認してください。
