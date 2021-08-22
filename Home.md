@@ -1,8 +1,18 @@
 # beatlist (draft)
 
 ## 既知の不具合
-### v1.2.6-beta2
+### オリジナル版からの不具合
+- **たまにメモリを大量に使用することがある。**
+  - 初回起動時および[Settings]画面で [UPDATE LIBRARY]を実行した時のメモリ大量使用は v1.2.6-beta3 で修正。
+  - それ以外の処理は未調査。
+- **Tooltip が表示された状態で画面遷移すると Tooltip が画面に残り続けることがある。**
+
+### v1.2.6-beta3
 (未発見)
+<br>
+
+### v1.2.6-beta2
+(このバージョンの変更による不具合は未発見)
 <br>
 
 ### v1.2.6-beta
@@ -29,16 +39,14 @@
   - 下記制限事項も参照のこと。
 
 ## 制限事項
-- **「Beatmap Online via beatsaver」画面で ![Search](https://github.com/ranmd9a/beatlist/wiki/images/search.png)(Search)を選択して検索を実行し、2ページ目に移動すると**  
-  **1ページ目に出ていた曲が再度出てくることがありますが、それは beatsaver.com の仕様のようです。(2021/08/14時点)**
-  - beatsaver.com でソート方法を「Relevance」にして検索し画面をスクロールさせると、同様に同じ曲が出てきます。
-  - ![Latest](https://github.com/ranmd9a/beatlist/wiki/images/latest.png)(Latest)を選択してから検索すると大丈夫のようです。
 - **「Saved Beatmaps」画面で、beatsaver.com から消されていても CustomLevels ディレクトリに存在している曲は表示できるようにしたつもりですが以下の制限があります。**
   - key (bsr)の値は beatsaver.com から取得できない限りわからない情報なので表示できません。
   - 同様に beatsaver.com にしかない情報(Down Votes, Up Votes, Rating, Downloads, Plays, Uploaded) は表示できません(0 または Invalid Date表示)。
   - 「>」を押して出てくる「Beatmap information」画面は表示できません。
 - **「My Playlists」画面で、beatsaver.com から消されていても CustomLevels ディレクトリに存在している曲は表示できるようにしたつもりですが以下の制限があります。(v1.2.6-beta2 以降)**
   - 曲の指定に hash でなく key を指定している playlist では、CustomLevels ディレクトリに存在していても削除された曲の表示はできません。  
+     <details><summary>例</summary><div>
+
      **OK**
      ```json
       {
@@ -54,6 +62,7 @@
           "key": "2ccb"
       },
      ```
+     </div></details>
   - 「>」を押して出てくる「Beatmap information」画面は表示できません。
 
 - **v1.2.4 では playlist に記載された曲の一括ダウンロードが可能でしたが beatsaver.com に負荷がかかるので無効にしています。**
@@ -69,8 +78,7 @@
         1. ＜BeatSaberインストールディレクトリ＞\Playlists ディレクトリに json/bplist ファイルを配置
         2. BeatSaber を起動
         3. ゲーム内で該当 playlist のアイコンを選択すると「DOWNLOAD ALL SONGS」というボタンが表示されるので押して待つ
-- **オリジナルの v1.2.x でメモリ使用量が急増することがある不具合は修正出来ていません。**
-  - 調査中
+- **オリジナルの v1.2.x でメモリ使用量が急増することがある不具合は[UPDATE LIBRARY]やスキャン中については修正しましたが、それ以外は調査 & 修正出来ていません。**
 
 ## オリジナル版からの ranmd9a版の変更点
 [CHANGELOG-ja.md](https://github.com/ranmd9a/beatlist/blob/develop/CHANGELOG-ja.md)も参照
@@ -82,10 +90,10 @@
 - [Saved Beatmaps]画面、[My Playlists]画面で、beatsaver.com から削除された(あるいは beatsaver.com が落ちていて情報が取得できなかった)曲は  
   CustomLevels 以下にダウンロード済みでも表示されないのを修正。
   - [制限事項](https://github.com/ranmd9a/beatlist/wiki#%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85)も参照のこと。
-- [Settings]画面で[CLEAR CACHE]をしたあと[UPDATE LIBRARY]を実行した際に、2021/04時点の beatsaver.com の譜面情報(約4万件)をキャッシュとして  
+- [Settings]画面で[CLEAR CACHE]をしたあと[UPDATE LIBRARY]を実行した際に、2021/08時点の beatsaver.com の譜面情報(約4万件)をキャッシュとして  
   読み込む処理を追加
   - オリジナルの beatlist が CustomLevels 以下に存在する曲すべて beatsaver.com に問い合わせを行うようになっているので(key/idを取得するため?) 1万件あったら1万回 beatsaver.com に問い合わせが行われます。それを避けるため。
-  - 2021/04時点のキャッシュなので [Saved Beatmaps]画面や [My Playlists]画面に表示される UpVote, DownVote, Downloads などの値は  
+  - 2021/08時点のキャッシュなので [Saved Beatmaps]画面や [My Playlists]画面に表示される UpVote, DownVote, Downloads などの値は  
     最新の値と異なる可能性があります。  
     最新の値は[Beatmap Online via beatsaver]画面で検索して確認するか beatsaver.com で確認してください。
 
@@ -97,7 +105,6 @@
   - ただしエラーが起きた時は削除されないかもしれません。
 
 ### Others
-- [Home]画面の変更履歴表示を無効化 (復活させるかどうかは未定)
 - [制限事項](https://github.com/ranmd9a/beatlist/wiki#%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85)にも記載の通り、[My Playlists]画面の一括ダウンロード機能を無効化。
   - オリジナル版は少なくとも beatsaver.com の新APIでの帯域制限にうまく対応できていないので、beatsaver.com に負荷がかかるのを避けるため。
   - 一括ダウンロードの代替手段については制限事項を参照。
