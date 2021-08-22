@@ -70,8 +70,7 @@
      - ModAssistant の場合
         1. ModAssistant の [Options] 画面を開く
         2. [Tools] の [Install Playlist] ボタンを押して json/bplist ファイルを選択  
-        少し待つと json/bplist ファイルが＜BeatSaberインストールディレクトリ＞\Playlists ディレクトリにコピーされ、  
-        playlist に含まれている曲が ＜BeatSaberインストールディレクトリ＞\Beat Saber_Data\CustomLevels ディレクトリにダウンロードされます。  
+        少し待つと json/bplist ファイルが＜BeatSaberインストールディレクトリ＞\Playlists ディレクトリにコピーされ、playlist に含まれている曲が ＜BeatSaberインストールディレクトリ＞\Beat Saber_Data\CustomLevels ディレクトリにダウンロードされます。  
     　※beatsaver.com から消されてたら failed とか表示されますがそれ以外の曲はDLできているはず
 
      - PlaylistManager の場合
@@ -87,11 +86,9 @@
 - beatsaver.com の新APIに対応
   - それに伴い [Beatmap Online via beatsaver]画面の最終ページへの移動ボタンを削除
   - [Beatmap Online via beatsaver]画面の Hot, Download, Plays, Rating ボタンを削除 (新APIに存在しない、または実装未修正のため)
-- [Saved Beatmaps]画面、[My Playlists]画面で、beatsaver.com から削除された(あるいは beatsaver.com が落ちていて情報が取得できなかった)曲は  
-  CustomLevels 以下にダウンロード済みでも表示されないのを修正。
+- [Saved Beatmaps]画面、[My Playlists]画面で、beatsaver.com から削除された(あるいは beatsaver.com が落ちていて情報が取得できなかった)曲は CustomLevels 以下にダウンロード済みでも表示されないのを修正。
   - [制限事項](https://github.com/ranmd9a/beatlist/wiki#%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85)も参照のこと。
-- [Settings]画面で[CLEAR CACHE]をしたあと[UPDATE LIBRARY]を実行した際に、2021/08時点の beatsaver.com の譜面情報(約4万件)をキャッシュとして  
-  読み込む処理を追加
+- [Settings]画面で[CLEAR CACHE]をしたあと[UPDATE LIBRARY]を実行した際に、2021/08時点の beatsaver.com の譜面情報(約4万件)をキャッシュとして読み込む処理を追加
   - オリジナルの beatlist が CustomLevels 以下に存在する曲すべて beatsaver.com に問い合わせを行うようになっているので(key/idを取得するため?) 1万件あったら1万回 beatsaver.com に問い合わせが行われます。それを避けるため。
   - 2021/08時点のキャッシュなので [Saved Beatmaps]画面や [My Playlists]画面に表示される UpVote, DownVote, Downloads などの値は  
     最新の値と異なる可能性があります。  
