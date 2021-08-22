@@ -73,7 +73,7 @@
   - 調査中
 
 ## オリジナル版からの ranmd9a版の変更点
-そのうち CHANGELOG.md に転記します。
+[CHANGELOG-ja.md](https://github.com/ranmd9a/beatlist/blob/develop/CHANGELOG-ja.md)も参照
 
 ### Improvement
 - beatsaver.com の新APIに対応
@@ -99,5 +99,5 @@
 ### Others
 - [Home]画面の変更履歴表示を無効化 (復活させるかどうかは未定)
 - [制限事項](https://github.com/ranmd9a/beatlist/wiki#%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85)にも記載の通り、[My Playlists]画面の一括ダウンロード機能を無効化。
-  - beatsaver.com に負荷がかかるのを避けるため。旧APIのように beatsaver.com からのダウンロードが禁止されては無意味なので。
+  - オリジナル版は少なくとも beatsaver.com の新APIでの帯域制限にうまく対応できていないので、beatsaver.com に負荷がかかるのを避けるため。
   - 一括ダウンロードの代替手段については制限事項を参照。
