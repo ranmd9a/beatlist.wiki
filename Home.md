@@ -17,6 +17,8 @@
 <br>
 
 ### v1.2.6-beta
+<details><summary>表示</summary><div>
+
 - **「Beatmap Online via beatsaver」画面で ![Search](https://github.com/ranmd9a/beatlist/wiki/images/search.png)(Search) ![Latest](https://github.com/ranmd9a/beatlist/wiki/images/latest.png)(Latest)で検索した場合、固定で 1-200件のデータが常にある想定にしている。**  
   ※beatsaver.com の仕様変更で検索結果の件数が取れなくなったため。暫定対応としてそういう挙動にしています。
   - 検索結果が何万件とあったとしても10ページ目までしか表示できません。
@@ -38,6 +40,10 @@
   - v1.2.5 で修正したつもりでしたがバグってました。
   - 次のバージョンで修正します。→ v1.2.6-beta2 で修正済
   - 下記制限事項も参照のこと。
+</div></details>
+
+<br>
+<br>
 
 ## 制限事項
 - **「Saved Beatmaps」画面で、beatsaver.com から消されていても CustomLevels ディレクトリに存在している曲は表示できるようにしたつもりですが以下の制限があります。**
@@ -79,6 +85,9 @@
         2. BeatSaber を起動
         3. ゲーム内で該当 playlist のアイコンを選択すると「DOWNLOAD ALL SONGS」というボタンが表示されるので押して待つ
 - **オリジナルの v1.2.x でメモリ使用量が急増することがある不具合は[UPDATE LIBRARY]やスキャン中については修正しましたが、それ以外は調査 & 修正出来ていません。**
+
+<br>
+<br>
 
 ## オリジナル版からの ranmd9a版の変更点
 [CHANGELOG-ja.md](https://github.com/ranmd9a/beatlist/blob/develop/CHANGELOG-ja.md)も参照
