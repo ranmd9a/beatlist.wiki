@@ -85,6 +85,7 @@
         2. BeatSaber を起動
         3. ゲーム内で該当 playlist のアイコンを選択すると「DOWNLOAD ALL SONGS」というボタンが表示されるので押して待つ
 - **オリジナルの v1.2.x でメモリ使用量が急増することがある不具合は[UPDATE LIBRARY]やスキャン中については修正しましたが、それ以外は調査 & 修正出来ていません。**
+- **(2021/08/23) [Settings]画面の[Beatsaver server url] は既定値の [Beatsaver] にしてください。[BeatSaberPlus] だと動きません。**
 
 <br>
 <br>
