@@ -9,7 +9,9 @@
 - **Tooltip が表示された状態で画面遷移すると Tooltip が画面に残り続けることがある。**
 
 ### v1.2.6-beta3
-(未発見)
+- **[My Playlists]画面で[Remove from playlist]ボタンが押せないことがある。**
+  - このバージョンのみの不具合かは不明。
+
 <br>
 
 ### v1.2.6-beta2
