@@ -4,7 +4,7 @@
 2. 「Windows によって PC が保護されました」という警告メッセージが出る場合は [詳細情報] をクリックして[実行]ボタンを押してください。
 
    - ここ以外の場所からダウンロードした beatlist Setup 1.x.x.exe を実行している場合は事前にウイルス対策ソフトなどで安全性を確認してください。
-     - ここからダウンロードした場合も確認いただいたほうが安全です。
+   - もちろん、ここからダウンロードした場合も確認いただいたほうが安全です。
 
 3. 以下の画面が表示された場合は [SKIP] ボタンを押してください。  
    表示されなかった場合、[Settings] 画面が表示されていなければ左下の歯車マークを押して [Settings] 画面を開いて 5. に進んでください。
@@ -13,7 +13,7 @@
       <img src="https://github.com/ranmd9a/beatlist/wiki/images/installation/detect-installation-directory-failed.png" alt="detect installation directory failed" width="75%"/>
     </p>
 
-4. [Installation path]の右端にあるフォルダボタンを押して BeatSaber のインストールディレクトリを指定してください。
+4. [Installation path]の右端にあるフォルダアイコンを押して BeatSaber のインストールディレクトリを指定してください。
 
     インストールディレクトリは特に変更していなければ以下の場所です。
 
@@ -21,6 +21,8 @@
     | -- | -- |
     | Steam版 | `C:\Program Files (x86)\Steam\steamapps\common\Beat Saber\`  
     | Oculus (Rift)版 | `C:\Program Files\Oculus\Software\Software\hyperbolic-magnetism-beat-saber\` |
+
+    ※これ以降の説明手順では Steam版を`D:\STEAM\steamapps\common\Beat Saber`にインストールした場合の画面キャプチャを使用しています。
 
     <p>
       <img src="https://github.com/ranmd9a/beatlist/wiki/images/installation/select-installation-directory.png" alt="select installation directory" width="75%"/>
@@ -50,7 +52,7 @@
     | -- | -- | -- | -- |
     | 1 | `xx beatmaps loaded.` | Beat Saber_Data\CustomLevels ディレクトリ以下の読み込んだ曲の数 | |
     | 2 | `xx playlists loaded.` | Playlists ディレクトリ以下の読み込んだ playlist の数 | |
-    | 3 | `xxxxx beatmaps are cached` | Beat Saber_Data\CustomLevels以下の曲/playlist に含まれる曲についての情報を beatsaver.com から取得した数 | ※v1.2.6以降より、2021/08頃のデータ(約49000件)を事前に読み込んで beatsaver.com への問い合わせを削減しています。 |
+    | 3 | `xxxxx beatmaps are cached` | Beat Saber_Data\CustomLevels以下の曲/playlist に含まれる曲についての情報を beatsaver.com から取得した数 | v1.2.6以降より、2021/08頃のデータ(約49000件)を事前に読み込んで beatsaver.com への問い合わせを削減しています。 |
     | 4 | `xx beatmaps inside some playlist are invalid. ?` | playlist に含まれる曲のうち情報を取得できなかった曲の数 | No.5 同様に beatsaver.com から曲の情報を取得できなかった、playlist の内容が不正だった、等 |
     | 5 | `xx beatsaver cached beatmaps are invalid. ?` | CustomLevels 以下の曲および playlist に含まれる曲の情報が beatsaver.com から取得できなかった数 | beatsaver.com から削除された、何らかのトラブルにより beatsaver.com に接続できなかった、等 |
 
@@ -62,7 +64,8 @@
    </p>
 
    - `404: Not Found` と表示されている曲は beatsaver.com に存在しない曲(削除された曲)です。
-   - `rate limit` という文言のある曲は beatsaver.com に負荷がかかり問い合わせに制限がかけられたため、情報が取得できなかった曲です。
+   - `rate limit` という文言のある曲は beatsaver.com に負荷がかかり問い合わせに制限がかけられたため、情報が取得できなかった曲です。  
+     次回 beatlist を起動した時に再取得を試みます(たぶん)。
 
 9. 必要に応じて [Preferences] 以下の内容を設定してください。
 
@@ -73,10 +76,12 @@
     | 中項目 | 項目 | 値(太字は既定値) | 説明 |
     | -- | -- | -- | -- |
     | Application | Dark theme | **ON**/OFF | ON だと画面テーマが黒を基調とした配色に、OFF だと白を基調とした配色になります。 |
-    |  | Discord Rich Presence | **ON**/OFF | |
+    |  | Discord Rich Presence | ON/**OFF++ | discord の Rich Presence 機能を使用して現在 beatlist を使用していることを通知します。<br>**v1.2.6-beta3 で既定値を OFF に変更しました。** ranmd9a自身は使ったことないので今も動くか不明。 |
     | Playlists | Playlist export format | Json | 新しく playlist を作成した時の拡張子。現状 json しか選択できません。 |
-    | Beatsaver | Beatsaver server url | **Beatsaver (https://beatsaver.com/api)**<br>BeatSaberPlus (https://maps.beatsaberplus.com/api/) | 曲の情報を取得するためのサーバー。<br>**既定値の Beatsaver のままにしておいてください。** |
+    | Beatsaver | Beatsaver server url | **Beatsaver (https://beatsaver.com/api)**<br>BeatSaberPlus (https://maps.beatsaberplus.com/api/) | 曲の情報を取得するためのサーバー。<br>**既定値の Beatsaver のままにしておいてください。BeatSaberPlusだと動きません。** |
     | URI | Enable one click open | ON/**OFF** | ブラウザなどで `beatsaver://xxxx`というURIを開いたときに beatlist で該当の曲を開く([Beatmap Information]画面を開く)ように設定します。<br>ModAssistant の [Options]画面で[Enable OneClick Installs]を有効にしている場合は、競合するのでOFFにしてください。 |
     |  | Automatic URI download | ON/**OFF**| [Enable one click open]がONの状態でこの項目を ON にすると[Beatmap Inforamation]画面を開いたあとダウンロードも実行します。 |
     | Accessibility | Show text in difficulty label | ON/**OFF** | [Saved Beatmaps]画面などでは曲に含まれる difficulty を Easy: 緑, Normal: 青, Hard: 黄(橙), Expert: 赤, Expert+: 紫の丸いアイコンで表示しますが、この項目を ON にすると丸いアイコンの中にそれぞれ "E", "N", "H", "X", "+" の文字を表示します。 |
     |  | Combined mode | **None**/Greyscale | difficulty のアイコンを緑や青でなくグレースケールで表示します。 |
+
+以上
