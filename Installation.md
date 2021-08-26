@@ -52,7 +52,7 @@
     | -- | -- | -- | -- |
     | 1 | `xx beatmaps loaded.` | Beat Saber_Data\CustomLevels ディレクトリ以下の読み込んだ曲の数 | |
     | 2 | `xx playlists loaded.` | Playlists ディレクトリ以下の読み込んだ playlist の数 | |
-    | 3 | `xxxxx beatmaps are cached` | Beat Saber_Data\CustomLevels以下の曲/playlist に含まれる曲についての情報を beatsaver.com から取得した数 | v1.2.6以降より、2021/08頃のデータ(約49000件)を事前に読み込んで beatsaver.com への問い合わせを削減しています。 |
+    | 3 | `xxxxx beatmaps are cached.` | Beat Saber_Data\CustomLevels以下の曲/playlist に含まれる曲についての情報を beatsaver.com から取得した数 | v1.2.6以降より、2021/08頃のデータ(約49000件)を事前に読み込んで beatsaver.com への問い合わせを削減しています。 |
     | 4 | `xx beatmaps inside some playlist are invalid. ?` | playlist に含まれる曲のうち情報を取得できなかった曲の数 | No.5 同様に beatsaver.com から曲の情報を取得できなかった、playlist の内容が不正だった、等 |
     | 5 | `xx beatsaver cached beatmaps are invalid. ?` | CustomLevels 以下の曲および playlist に含まれる曲の情報が beatsaver.com から取得できなかった数 | beatsaver.com から削除された、何らかのトラブルにより beatsaver.com に接続できなかった、等 |
 
