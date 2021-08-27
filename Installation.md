@@ -76,10 +76,10 @@
     | 中項目 | 項目 | 値(太字は既定値) | 説明 |
     | -- | -- | -- | -- |
     | Application | Dark theme | OFF/**ON** | ON だと画面テーマが黒を基調とした配色に、OFF だと白を基調とした配色になります。 |
-    |  | Discord Rich Presence | **OFF**/ON | discord の Rich Presence 機能を使用して現在 beatlist を使用していることを通知します。<br>**v1.2.6-beta3 で既定値を OFF に変更しました。** ranmd9a自身は使ったことないので今も動くか不明。 |
+    |  | Discord Rich Presence | **OFF**/ON | discord の Rich Presence 機能を使用して現在 beatlist を使用していることを通知します。<br>※たとえばゲームをプレイしているときにdiscordの自分のアイコンの下に「xx をプレイ中です」のような文言を出す機能<br>**v1.2.6-beta3 で既定値を OFF に変更しました。** ranmd9a自身は使ったことないので今も動くか不明。 |
     | Playlists | Playlist export format | Json | 新しく playlist を作成した時の拡張子。現状 json しか選択できません。 |
     | Beatsaver | Beatsaver server url | **Beatsaver (https://beatsaver.com/api)**<br>BeatSaberPlus (https://maps.beatsaberplus.com/api/) | 曲の情報を取得するためのサーバー。<br>**既定値の Beatsaver のままにしておいてください。BeatSaberPlusだと動きません。** |
-    | URI | Enable one click open | **OFF**/ON | ブラウザなどで beatsaver.com に表示されている `One-Click`ボタンを押したときに beatlist で該当の曲を開く([Beatmap Information]画面を開く)ように設定します。<br>**ModAssistant の [Options]画面で[Enable OneClick Installs]を有効にしている場合は、競合するのでOFFにしてください。** |
+    | URI | Enable one click open | **OFF**/ON | ブラウザなどで beatsaver.com を開いたときに表示されている `One-Click`ボタンを押したときに beatlist で該当の曲を開く([Beatmap Information]画面を開く)ように設定します。<br>**ModAssistant の [Options]画面で[Enable OneClick Installs]を有効にしている場合は、競合するのでOFFにしてください。** |
     |  | Automatic URI download | **OFF**/ON| [Enable one click open]がONの状態でこの項目を ON にすると[Beatmap Information]画面を開いたあとダウンロードも実行します。 |
     | Accessibility | Show text in difficulty label | **OFF**/ON | [Saved Beatmaps]画面などでは曲に含まれる difficulty を Easy: 緑, Normal: 青, Hard: 黄(橙), Expert: 赤, Expert+: 紫の丸いアイコンで表示しますが、この項目を ON にすると丸いアイコンの中にそれぞれ "E", "N", "H", "X", "+" の文字を表示します。 |
     |  | Combined mode | **None**/Greyscale | Greyscale にすると difficulty のアイコンを緑や青などの色でなくグレースケールで表示します。 |
