@@ -1,4 +1,4 @@
-# インストール
+# 新規インストール
 
 1. [Release](https://github.com/ranmd9a/beatlist/releases) ページから 最新の beatlist Setup 1.x.x.exe をダウンロードし実行します。
 2. 「Windows によって PC が保護されました」という警告メッセージが出る場合は [詳細情報] をクリックして[実行]ボタンを押してください。
@@ -83,5 +83,16 @@
     |  | Automatic URI download | **OFF**/ON| [Enable one click open]がONの状態でこの項目を ON にすると[Beatmap Information]画面を開いたあとダウンロードも実行します。 |
     | Accessibility | Show text in difficulty label | **OFF**/ON | [Saved Beatmaps]画面などでは曲に含まれる difficulty を Easy: 緑, Normal: 青, Hard: 黄(橙), Expert: 赤, Expert+: 紫の丸いアイコンで表示しますが、この項目を ON にすると丸いアイコンの中にそれぞれ "E", "N", "H", "X", "+" の文字を表示します。 |
     |  | Combined mode | **None**/Greyscale | Greyscale にすると difficulty のアイコンを緑や青などの色でなくグレースケールで表示します。 |
+
+以上
+
+# 上書きインストール
+
+- 以前インストールしていたバージョンが v.1.1.x 等、古すぎる場合は事前に [Troubleshooting](https://github.com/ranmd9a/beatlist/wiki/Troubleshooting)の[方法2の手順](https://github.com/ranmd9a/beatlist/wiki/Troubleshooting#%E6%96%B9%E6%B3%952)で以前のデータを削除したほうが安全かもしれません。 
+  その場合は新規インストールになりますので前項の手順に従ってください。 
+
+1. [Release](https://github.com/ranmd9a/beatlist/releases) ページから 最新の beatlist Setup 1.x.x.exe をダウンロードし実行します。
+2. 「Windows によって PC が保護されました」という警告メッセージが出る場合は [詳細情報] をクリックして[実行]ボタンを押してください。
+3. beatlist が起動します。
 
 以上
