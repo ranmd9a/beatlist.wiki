@@ -64,7 +64,7 @@
    </p>
 
    - `404: Not Found` と表示されている曲は beatsaver.com に存在しない曲(削除された曲)です。
-   - `rate limit` という文言のある曲は beatsaver.com に負荷がかかり問い合わせに制限がかけられたため、情報が取得できなかった曲です。
+   - `We got rate limited` という文言のある曲は beatsaver.com に負荷がかかり問い合わせに制限がかけられたため、情報が取得できなかった曲です。
 
 9. 必要に応じて [Preferences] 以下の内容を設定してください。
 
