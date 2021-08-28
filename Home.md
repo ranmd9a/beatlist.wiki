@@ -9,6 +9,9 @@
      - My Playlists 画面で曲の追加・削除をしているとき若干(?)増えるようです。
 - **Tooltip が表示された状態で画面遷移すると Tooltip が画面に残り続けることがある。**
 - **[Settings]画面の[Invalid beatmaps in playlists]画面や[Invalid beatmaps]画面を ESCキーで閉じるとそれ以降開かなくなることがある。**
+- **[Settings]画面で[Beatsaver server url]を変更しても次回起動時に反映されていないことがある。**
+  - それとは関係なく、現時点では BeatsaberPlus に変更するとうまく動きません。
+
 ### v1.2.6-beta3
 - **[My Playlists]画面で[Remove from playlist]ボタンが押せない、もしくは Content 欄で曲を選択して[REMOVE]ボタンを押しても曲が削除されないことがある。**
   - このバージョンのみの不具合かは不明。次のバージョンで修正します。
