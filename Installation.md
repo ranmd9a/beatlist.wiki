@@ -53,12 +53,16 @@
     | 1 | `xx beatmaps loaded.` | Beat Saber_Data\CustomLevels ディレクトリ以下の読み込んだ曲の数 | |
     | 2 | `xx playlists loaded.` | Playlists ディレクトリ以下の読み込んだ playlist の数 | |
     | 3 | `xxxxx beatmaps are cached.` | Beat Saber_Data\CustomLevels以下の曲/playlist に含まれる曲についての情報を beatsaver.com から取得した数 | v1.2.6以降より、2021/08頃のデータ(約49000件)を事前に読み込んで beatsaver.com への問い合わせを削減しています。 |
-    | 4 | `xx beatmaps inside some playlists are invalid. ?` | playlist に含まれる曲のうち情報を取得できなかった曲の数 | No.5 同様に beatsaver.com から曲の情報を取得できなかった、playlist の内容が不正だった、等 |
-    | 5 | `xx beatsaver cached beatmaps are invalid. ?` | CustomLevels 以下の曲および playlist に含まれる曲の情報が beatsaver.com から取得できなかった数 | beatsaver.com から削除された、何らかのトラブルにより beatsaver.com に接続できなかった、等 |
+    | 4 | `x beatmaps are invalid. ?` | Beat Saber_Data\CustomLevels ディレクトリ以下の曲のうち不正なものの数 | 音楽データが含まれていない、info.dat が破損している、等 |
+    | 5 | `x playlist(s) are invalid. ?` | Playlists ディレクトリ以下の playlist のうち不正なものの数 | 不正な形式のため解析できない、タイトルが設定されていない、等 |
+    | 6 | `xx beatmaps inside some playlists are invalid. ?` | playlist に含まれる曲のうち情報を取得できなかった曲の数 | No.6 同様に beatsaver.com から曲の情報を取得できなかった、等 |
+    | 7 | `xx beatsaver cached beatmaps are invalid. ?` | Beat Saber_Data\CustomLevels 以下の曲および playlist に含まれる曲の情報が beatsaver.com から取得できなかった数 | beatsaver.com から削除された、何らかのトラブルにより beatsaver.com に接続できなかった、等 |
 
-8. 上記の No.4、No.5 については `?` マークをクリックすると詳細が表示されます。
+    ※該当するものがなければ No.4 から No.7 は表示されません。
 
-   No.5 の例
+8. 上記の No.4 から No.7 については `?` マークをクリックすると詳細が表示されます。
+
+   No.7 の例
    <p>
       <img src="https://github.com/ranmd9a/beatlist/wiki/images/installation/invalid-beatmaps.png" alt="Invalid beatmaps" width="75%"/>
    </p>
