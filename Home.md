@@ -106,7 +106,7 @@
 ### Improvement
 - beatsaver.com の新APIに対応
   - それに伴い [Beatmap Online via beatsaver]画面の最終ページへの移動ボタンを削除
-  - [Beatmap Online via beatsaver]画面の Hot, Download, Plays, Rating ボタンを削除 (新APIに存在しない、または実装未修正のため)
+  - [Beatmap Online via beatsaver]画面の Hot, Download, Plays ボタンを削除 (新APIに存在しない、または実装未修正のため)
 - [Saved Beatmaps]画面、[My Playlists]画面で、beatsaver.com から削除された(あるいは beatsaver.com が落ちていて情報が取得できなかった)曲は CustomLevels 以下にダウンロード済みでも表示されないのを修正。
   - [制限事項](https://github.com/ranmd9a/beatlist/wiki#%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85)も参照のこと。
 - [Settings]画面で[CLEAR CACHE]をしたあと[UPDATE LIBRARY]を実行した際に、2021/08時点の beatsaver.com の譜面情報(約4万件)をキャッシュとして読み込む処理を追加
