@@ -15,6 +15,11 @@
   - v1.2.6-beta4 で修正済み。
   - それとは関係なく、現時点では BeatsaberPlus に変更するとうまく動きません。
 
+### v1.2.6-beta4
+- [Beatmap Information]画面の[Refresh the data]ボタンを押しても画面に最新情報が反映されない。
+  - [Beatmap Information]画面を開きなおせば反映されます。
+  - beta3 も同様。次のバージョンで修正します。
+
 ### v1.2.6-beta3
 - ~~[My Playlists]画面で[Remove from playlist]ボタンが押せない、もしくは Content 欄で曲を選択して[REMOVE]ボタンを押しても曲が削除されないことがある。~~
   - このバージョンのみの不具合かは不明。次のバージョンで修正します。
