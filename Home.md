@@ -96,7 +96,7 @@
         2. BeatSaber を起動
         3. ゲーム内で該当 playlist のアイコンを選択すると「DOWNLOAD」というボタンが表示されるので押して待つ
 - **オリジナルの v1.2.x でメモリ使用量が急増することがある不具合については[既知の不具合](https://github.com/ranmd9a/beatlist/wiki#%E6%97%A2%E7%9F%A5%E3%81%AE%E4%B8%8D%E5%85%B7%E5%90%88)参照。**
-- **(2021/08/23) [Settings]画面の[Beatsaver server url] は既定値の [Beatsaver] にしてください。[BeatSaberPlus] だと動きません。**
+- **[Settings]画面の[Beatsaver server url] は既定値の [Beatsaver] にしてください。[BeatSaberPlus] だと動きません。**
 
 <br>
 <br>
