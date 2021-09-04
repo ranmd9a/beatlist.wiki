@@ -6,6 +6,8 @@
 - **たまにメモリを大量に使用することがある。**
   - 初回起動時や[Settings]画面で [UPDATE LIBRARY]を実行した時、または playlist を追加した時のメモリ大量使用は v1.2.6-beta3 で修正。
   - 基本的に beatlist が固まった状態になると同時にメモリ使用量が増えるのですが、v1.2.6 でなるべく無応答になる時間は減らしたつもりです。
+- **(2021/09/04)初回インストールで Beatsaber インストールディレクトリを指定、[UPDATE LIBRARY]を実行したあとに Beat Saber_Data\CustomLevels ディレクトリや Playlistsディレクトリに曲や playlist を追加しても画面に反映されない。**
+  - beatlist を再起動すればそれ以降反映されるようになります。
 - **Tooltip が表示された状態で画面遷移すると Tooltip が画面に残り続けることがある。**
 - ~~[Settings]画面の[Invalid beatmaps in playlists]画面や[Invalid beatmaps]画面を ESCキーで閉じるとそれ以降開かなくなることがある。~~
   - v1.2.6-beta4 で修正済み。
