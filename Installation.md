@@ -56,7 +56,7 @@
     | 4 | `x beatmaps are invalid. ?` | Beat Saber_Data\CustomLevels ディレクトリ以下の曲のうち不正なものの数 | 音楽データが含まれていない、info.dat が破損している、等 |
     | 5 | `x playlist(s) are invalid. ?` | Playlists ディレクトリ以下の playlist のうち不正なものの数 | 不正な形式のため解析できない、タイトルが設定されていない、等 |
     | 6 | `xx beatmaps inside some playlists are invalid. ?` | playlist に含まれる曲のうち情報を取得できなかった曲の数 | No.7 同様に beatsaver.com から曲の情報を取得できなかった、等 |
-    | 7 | `xx beatsaver cached beatmaps are invalid. ?` | Beat Saber_Data\CustomLevels 以下の曲および playlist に含まれる曲の情報が beatsaver.com から取得できなかった数 | beatsaver.com から削除された、何らかのトラブルにより beatsaver.com に接続できなかった、等 |
+    | 7 | `xx beatsaver cached beatmaps are invalid. ?` | Beat Saber_Data\CustomLevels 以下の曲および playlist に含まれる曲のうち、情報が beatsaver.com から取得できなかった数 | beatsaver.com から削除された、何らかのトラブルにより beatsaver.com に接続できなかった、等 |
 
     ※該当するものがなければ No.4 から No.7 は表示されません。
 
