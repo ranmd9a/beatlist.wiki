@@ -9,7 +9,7 @@
 | ボタン/アイコン | 名前(仮称) | 説明 |
 |:-:|:--|:--|
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/headers_selection.png" alt="headers selection" width="461px" /></p> | - | テーブルに表示する列を選択します。|
-| <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/refresh_icon.png" alt="refresh" width="24px"/></p> | Refresh ボタン | beatlist に読み込まれているはずなのに反映されない場合、このボタンを押すと反映されます。 |
+| <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/refresh_icon.png" alt="refresh" width="24px"/></p> | Refresh ボタン | テーブルの内容を再取得します。<br>このボタンを押しても表示されない場合は[Settings]画面から[UPDATE LIBRARY]を実行してください。 |
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/search_box.png" alt="search box" width="208px"/></p> | 検索ボックス | 表示されている曲の検索条件を入力します。 |
 
 ## テーブル
