@@ -10,7 +10,7 @@
 |:-:|:--|:--|
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/headers_selection.png" alt="headers selection" width="461px" /></p> | - | テーブルに表示する列を選択します。|
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/refresh_icon.png" alt="refresh" width="24px"/></p> | Refresh ボタン | beatlist に読み込まれているはずなのに反映されない場合、このボタンを押すと反映されます。 |
-| <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/search_box.png" alt="search box" width="278px"/></p> | 検索ボックス | 表示されている曲の検索条件を入力します。 |
+| <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/search_box.png" alt="search box" width="208px"/></p> | 検索ボックス | 表示されている曲の検索条件を入力します。 |
 
 ## テーブル
 
