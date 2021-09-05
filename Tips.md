@@ -10,13 +10,13 @@
 |:-:|:--|:--|
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/headers_selection.png" alt="headers selection" width="461px" /></p> | - | テーブルに表示する列を選択します。|
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/refresh_icon.png" alt="refresh" width="24px"/></p> | Refresh ボタン | beatlist に読み込まれているはずなのに反映されない場合、このボタンを押すと反映されます。 |
-| <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/search_box.png" alt="search box" width="100px"/></p> | 検索ボックス | 表示されている曲の検索条件を入力します。 |
+| <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/search_box.png" alt="search box" width="278px"/></p> | 検索ボックス | 表示されている曲の検索条件を入力します。 |
 
 ## テーブル
 
 | ボタン/アイコン | 名前(仮称) | 説明 |
 |:-:|:--|:--|
-| <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/trash_icon.png" alt="trash" width="24px"/></p> | ゴミ箱 | 表示されている曲を CustomLevels ディレクトリから削除します。 |
+| <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/trash_icon.png" alt="trash" width="24px"/></p> | 削除ボタン | 表示されている曲を CustomLevels ディレクトリから削除します。 |
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/add_playlists_icon.png" alt="add playlists to" width="24px"/></p> | プレイリスト追加/削除ボタン | 表示されている曲を playlist に追加、または playlist から削除するためのダイアログを開きます。 |
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/copy_bsr_icon.png" alt="copy bsr" width="24px"/></p> | BSRコピーボタン | twitch などで配信者のかたにプレイ曲をリクエストする際の BSR をクリップボードにコピーします。 |
 
@@ -30,4 +30,4 @@
 |:-:|:--|:--|
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/filter_icon.png" alt="filter" width="24px"/></p> | Filter ボタン | 表示されている列のフィルター条件を指定します。<br>検索ボックスでの条件とは別に絞り込むことができます。 |
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/rows_per_page.png" alt="rows per page" width="162px" /></p> | 1ページあたりの行数 | 1ページあたりの表示行数を選択します。<br>5, 10, 15, 20, 25, 50, 100, all が選択可能ですが all は曲が大量にある場合、色々遅くなります。 |
-| <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/pagination.png" alt="pagination" width="448px" /></p> | ページ表示およびページ移動ボタン | 現在表示している曲の行番号と総曲数の表示、およびページ移動用のボタンです。<br>ボタンは順に、先頭に移動、前のページに移動、次のページに移動、最後に移動、です。 |
+| <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/pagination.png" alt="pagination" width="224px" /></p> | ページ表示およびページ移動ボタン | 現在表示している曲の行番号と総曲数の表示、およびページ移動用のボタンです。<br>ボタンは順に、先頭に移動、前のページに移動、次のページに移動、最後に移動、です。 |
