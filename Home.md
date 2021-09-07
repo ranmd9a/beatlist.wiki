@@ -9,6 +9,14 @@
   - 基本的に beatlist が固まった状態になると同時にメモリ使用量が増えるのですが、v1.2.6 でなるべく無応答になる時間は減らしたつもりです。
 - **(2021/09/04)初回インストールで Beatsaber インストールディレクトリを指定、[UPDATE LIBRARY]を実行したあとに Beat Saber_Data\CustomLevels ディレクトリや Playlistsディレクトリに曲や playlist を追加しても画面に反映されない。**
   - beatlist を再起動すればそれ以降反映されるようになります。
+- **(2021/09/07)Beastsaber の playlist のうち BOM 付きの playlist ファイルを開けない。**
+  - 次のバージョンで修正します。
+- **(2021/09/07)Beastsaber の playlist をダウンロードすると、カバー画像が jpeg でもダウンロード時に png とみなして保存してしまう。**
+  - `"cover":"data:image/jpeg;base64,xxxx` を xxxx 部分はそのまま `"cover":"data:image/png;base64,xxxx"` で保存する。
+  - 後者の状態になっていても beatlist の表示上はとりあえず問題ない(内蔵の Chromium がうまいことやってくれている)ようですが、ほかのソフトでの表示がおかしくなる可能性があるため次のバージョンで修正します。
+- **(2021/09/07)Beastsaber の playlist をダウンロードして [My Playlists] 画面で編集しても反映されないことがある。**
+  - 調査中。いったん playlist 個別ページから [My Playlists]画面に戻って選択しなおせばそれ以降は反映されるかもしれません。
+    - Playlists ディレクトリにダウンロードした時のファイル名と、[My Playlists] 画面で編集して保存しなおすときのファイル名の命名規則が異なっている？ため別ファイル扱いとなり更新後のデータを読み込めない？
 - **Tooltip が表示された状態で画面遷移すると Tooltip が画面に残り続けることがある。**
 - ~~[Settings]画面の[Invalid beatmaps in playlists]画面や[Invalid beatmaps]画面を ESCキーで閉じるとそれ以降開かなくなることがある。~~
   - v1.2.6-beta4 で修正済み。
