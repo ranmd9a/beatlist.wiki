@@ -6,23 +6,27 @@
 - **たまにメモリを大量に使用することがある。**
   - 初回起動時や[Settings]画面で [UPDATE LIBRARY]を実行した時、または playlist を追加した時のメモリ大量使用は v1.2.6-beta3 で修正。
      - (2021/09/06) v1.2.6 でもまだ再発するようなので検討します。
+     - (2021/09/08) ひとまず原因と思われる個所を修正しました。再々発するようならまた調査します。
   - 基本的に beatlist が固まった状態になると同時にメモリ使用量が増えるのですが、v1.2.6 でなるべく無応答になる時間は減らしたつもりです。
 - **(2021/09/04)初回インストールで Beatsaber インストールディレクトリを指定、[UPDATE LIBRARY]を実行したあとに Beat Saber_Data\CustomLevels ディレクトリや Playlistsディレクトリに曲や playlist を追加しても画面に反映されない。**
   - beatlist を再起動すればそれ以降反映されるようになります。
-- **(2021/09/07)Beastsaber の playlist のうち BOM 付きの playlist ファイルを開けない。**
-  - 次のバージョンで修正します。
-- **(2021/09/07)Beastsaber の playlist をダウンロードすると、カバー画像が jpeg でもダウンロード時に png とみなして保存してしまう。**
-  - `"cover":"data:image/jpeg;base64,xxxx` を xxxx 部分はそのまま `"cover":"data:image/png;base64,xxxx"` で保存する。
-  - 後者の状態になっていても beatlist の表示上はとりあえず問題ない(内蔵の Chromium がうまいことやってくれている)ようですが、ほかのソフトでの表示がおかしくなる可能性があるため次のバージョンで修正します。
-- **(2021/09/07)Beastsaber の playlist をダウンロードして [My Playlists] 画面で編集しても反映されないことがある。**
-  - 調査中。いったん playlist 個別ページから [My Playlists]画面に戻って選択しなおせばそれ以降は反映されるかもしれません。
-    - Playlists ディレクトリにダウンロードした時のファイル名と、[My Playlists] 画面で編集して保存しなおすときのファイル名の命名規則が異なっている？ため別ファイル扱いとなり更新後のデータを読み込めない？
 - **Tooltip が表示された状態で画面遷移すると Tooltip が画面に残り続けることがある。**
+
+<br>
+
 - ~~[Settings]画面の[Invalid beatmaps in playlists]画面や[Invalid beatmaps]画面を ESCキーで閉じるとそれ以降開かなくなることがある。~~
   - v1.2.6-beta4 で修正済み。
 - ~~[Settings]画面で[Beatsaver server url]を変更しても次回起動時に反映されていないことがある。~~
   - v1.2.6-beta4 で修正済み。
   - それとは関係なく、現時点では BeatsaberPlus に変更するとうまく動きません。
+- ~~(2021/09/07)Beastsaber の playlist のうち BOM 付きの playlist ファイルを開けない。~~
+  - 次のバージョンで修正します。 → v1.2.7 で修正済み。
+- ~~(2021/09/07)Beastsaber の playlist をダウンロードすると、カバー画像が jpeg でもダウンロード時に png とみなして保存してしまう。~~
+  - `"cover":"data:image/jpeg;base64,xxxx` を xxxx 部分はそのまま `"cover":"data:image/png;base64,xxxx"` で保存する。
+  - 後者の状態になっていても beatlist の表示上はとりあえず問題ない(内蔵の Chromium がうまいことやってくれている)ようですが、ほかのソフトでの表示がおかしくなる可能性があるため次のバージョンで修正します。
+    - v1.2.7 で修正済み。
+- ~~(2021/09/07)Beastsaber の playlist をダウンロードして [My Playlists] 画面で編集しても反映されないことがある。~~
+  - v1.2.7 で修正済み。
 
 ### ■v1.2.6-beta4
 - ~~[Beatmap Information]画面の[Refresh the data]ボタンを押しても画面に最新情報が反映されない。beta3 も同様。~~
