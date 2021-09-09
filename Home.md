@@ -28,7 +28,7 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
   - `"cover":"data:image/jpeg;base64,xxxx` を xxxx 部分はそのまま `"cover":"data:image/png;base64,xxxx"` で保存する。
   - 後者の状態になっていても beatlist の表示上はとりあえず問題ない(内蔵の Chromium がうまいことやってくれている)ようですが、ほかのソフトでの表示がおかしくなる可能性があるため次のバージョンで修正します。
     - v1.2.7 で修正済み。
-- ~~(2021/09/07)Beastsaber の playlist をダウンロードして [My Playlists] 画面で編集しても反映されないことがある。~~
+- ~~(2021/09/07)[Beatsaber Playlists]画面でダウンロードした Beastsaber の playlist を [My Playlists] 画面で編集しても反映されないことがある。~~
   - v1.2.7 で修正済み。
 
 ### ■v1.2.6-beta4
