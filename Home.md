@@ -1,4 +1,7 @@
-# beatlist (draft)
+# beatlist
+
+## 概要
+BeatSaber のプレイリストを管理するための Windows アプリケーションです。
 
 ## 既知の不具合
 
