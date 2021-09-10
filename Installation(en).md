@@ -5,7 +5,7 @@
 1. Download and run the latest `beatlist.Setup.1.x.x.exe` from the [Release](https://github.com/ranmd9a/beatlist/releases) page.
 2. If you get a warning message that "Windows protected your PC", click "More info" and then click the "Run anyway" button.
 
-   - Before executing beatlist Setup 1.x.x.exe downloaded from a location other than the Release page, check the safety with antivirus software.
+   - Before executing `beatlist.Setup.1.x.x.exe` downloaded from a location other than the Release page, check the safety with antivirus software.
    - Of course, it is also safer to check if you download from the Release page.
 
 3. If the following screen is displayed, click the [SKIP] button.  
@@ -19,7 +19,7 @@
 
     The installation directory is as follows unless you have changed it.
 
-    | store | directory |
+    | Store | Directory |
     | -- | -- |
     | Steam | `C:\Program Files (x86)\Steam\steamapps\common\Beat Saber\`  
     | Oculus (Rift) | `C:\Program Files\Oculus\Software\Software\hyperbolic-magnetism-beat-saber\` |
