@@ -4,7 +4,7 @@ English -> [Google translation](https://translate.google.com/translate?hl=&sl=ja
 
 ## 概要
 BeatSaber のプレイリストを管理するための Windows アプリケーションです。  
-[https://github.com/Alaanor/beatlist](https://github.com/Alaanor/beatlist)の v1.2.4 がオリジナルでそれを修正しています。
+[https://github.com/Alaanor/beatlist](https://github.com/Alaanor/beatlist)の v1.2.4 がオリジナルです。
 
 ## 既知の不具合
 
