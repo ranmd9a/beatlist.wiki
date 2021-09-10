@@ -126,7 +126,7 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
    - 反映させるためにはデータの再読み込みが必要で、`Beat Saber_Data\CustomLevels`以下に大量の曲がある場合遅くなるためリアルタイムでの反映はOFFにしています。
    - いったん [My Playlists]画面に戻って開きなおせば反映されます。
 - **playlist を beatlist で編集すると、playlistTitle の英数字以外をアンダーバーに置換した文字列のファイル名に変更されます。**
-   - さらに、編集を [My Playlist] の各 playlist 編集画面で行った場合は、該当の playlist を見失う(?)のでそれ以降の編集が反映されません。
+   - さらに、編集を [My Playlist] の各 playlist 編集画面で行った場合は、beatlist は該当の playlist を見失う(?)のでそれ以降の編集が反映されません。
    - いったん [My Playlists]画面に戻って開きなおせば反映されます。
    - これはオリジナル版からそういう実装になっています。
 
