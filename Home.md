@@ -32,6 +32,9 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
 - ~~(2021/09/07)[Beatsaber Playlists]画面でダウンロードした Beastsaber の playlist を [My Playlists] 画面で編集しても反映されないことがある。~~
   - v1.2.7 で修正済み。
 
+### ■v1.2.7
+- **v1.2.7 以降に追加した playlist のカバー画像が jpeg の場合、png 画像に差し替えても cover画像が `data:image/png;base64,xxxx` にならず `data:image/jpeg;base64,xxxx` のままになる。**
+
 ### ■v1.2.6-beta4
 - ~~[Beatmap Information]画面の[Refresh the data]ボタンを押しても画面に最新情報が反映されない。beta3 も同様。~~
   - [Beatmap Information]画面を開きなおせば反映されます。
