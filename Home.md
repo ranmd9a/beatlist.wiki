@@ -1,5 +1,7 @@
 # beatlist
 
+English -> [Google translation](https://translate.google.com/translate?hl=&sl=ja&tl=en&u=https%3A%2F%2Fgithub.com%2Franmd9a%2Fbeatlist%2Fwiki&sandbox=1)
+
 ## 概要
 BeatSaber のプレイリストを管理するための Windows アプリケーションです。  
 [https://github.com/Alaanor/beatlist](https://github.com/Alaanor/beatlist)の v1.2.4 がオリジナルでそれを修正しています。
@@ -11,8 +13,8 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
   - 初回起動時や[Settings]画面で [UPDATE LIBRARY]を実行した時、または playlist を追加した時のメモリ大量使用は v1.2.6-beta3 で修正。
      - ~~(2021/09/06) v1.2.6 でもまだ再発するようなので検討します。~~
      - (2021/09/08) ひとまず原因と思われる個所を v1.2.7 で修正しました。再々発するようならまた調査します。
-  - 基本的に beatlist が固まった状態になると同時にメモリ使用量が増えるのですが、v1.2.6 でなるべく無応答になる時間は減らしたつもりです。
-- **(2021/09/04)初回インストールで Beatsaber インストールディレクトリを指定、[UPDATE LIBRARY]を実行したあとに Beat Saber_Data\CustomLevels ディレクトリや Playlistsディレクトリに曲や playlist を追加しても画面に反映されない。**
+  - 基本的に beatlist が固まった状態になると同時にメモリ使用量が増えるのですが、v1.2.6 と v1.2.7 でなるべく無応答になる時間は減らしたつもりです。
+- **(2021/09/04)初回インストールで Beatsaber インストールディレクトリを指定、[UPDATE LIBRARY]を実行したあとに `Beat Saber_Data\CustomLevels` ディレクトリや `Playlists` ディレクトリに曲や playlist を追加しても画面に反映されない。**
   - beatlist を再起動すればそれ以降反映されるようになります。
 - **Tooltip が表示された状態で画面遷移すると Tooltip が画面に残り続けることがある。**
 
@@ -34,6 +36,7 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
 
 ### ■v1.2.7
 - **v1.2.7 以降に追加した playlist のカバー画像が jpeg の場合、png 画像に差し替えても cover画像が `data:image/png;base64,xxxx` にならず `data:image/jpeg;base64,xxxx` のままになる。**
+  - 修正漏れ。そのうち修正します。
 
 ### ■v1.2.6-beta4
 - ~~[Beatmap Information]画面の[Refresh the data]ボタンを押しても画面に最新情報が反映されない。beta3 も同様。~~
@@ -69,7 +72,7 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
 - **playlist に beatsaver.com から取得できない曲が含まれている場合、「Settings」画面の「xx beatmaps inside some playlists are invalid.」にエラーとして記録されるが、それが2重にカウントされている。**
   - 次のバージョンで修正します。→ v1.2.6-beta2 で修正済
 
-- **「My Playlists」画面で playlist を選択し、それに含まれる曲の一覧を表示した場合、beatsaver.com から消された曲は CustomLevels ディレクトリに存在していても表示されない。**
+- **「My Playlists」画面で playlist を選択し、それに含まれる曲の一覧を表示した場合、beatsaver.com から消された曲は `Beat Saber_Data\CustomLevels` ディレクトリに存在していても表示されない。**
   - v1.2.5 で修正したつもりでしたがバグってました。
   - 次のバージョンで修正します。→ v1.2.6-beta2 で修正済
   - 下記制限事項も参照のこと。
@@ -79,12 +82,12 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
 <br>
 
 ## 制限事項
-- **「Saved Beatmaps」画面で、beatsaver.com から消されていても CustomLevels ディレクトリに存在している曲は表示できるようにしたつもりですが以下の制限があります。**
+- **[Saved Beatmaps]画面で、beatsaver.com から消されていても `Beat Saber_Data\CustomLevels`ディレクトリに存在している曲は表示できるようにしたつもりですが以下の制限があります。**
   - key (bsr)の値は beatsaver.com から取得できない限りわからない情報なので表示できません。
-  - 同様に beatsaver.com にしかない情報(Down Votes, Up Votes, Rating, Downloads, Plays, Uploaded) は表示できません(0 または Invalid Date表示)。
-  - 「>」を押して出てくる「Beatmap information」画面は表示できません。
-- **「My Playlists」画面で、beatsaver.com から消されていても CustomLevels ディレクトリに存在している曲は表示できるようにしたつもりですが以下の制限があります。(v1.2.6-beta2 以降)**
-  - 曲の指定に hash でなく key を指定している playlist では、CustomLevels ディレクトリに存在していても削除された曲の表示はできません。  
+  - 同様に beatsaver.com にしかない情報(`Up Votes`, `Down Votes`, `Rating`, `Downloads`, `Plays`, `Uploaded`) は表示できません(0 または `Invalid Date`表示)。
+  - 「>」を押して出てくる [Beatmap information] 画面は表示できません。
+- **[My Playlists]画面で、beatsaver.com から消されていても `Beat Saber_Data\CustomLevels` ディレクトリに存在している曲は表示できるようにしたつもりですが以下の制限があります。(v1.2.6-beta2 以降)**
+  - 曲の指定に hash でなく key を指定している playlist では、`Beat Saber_Data\CustomLevels` ディレクトリに存在していても削除された曲の表示はできません。  
      <details><summary>例</summary><div>
 
      **OK**
@@ -103,27 +106,27 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
       },
      ```
      </div></details>
-  - 「>」を押して出てくる「Beatmap information」画面は表示できません。
+  - 「>」を押して出てくる[Beatmap information]画面は表示できません。
 
 - **v1.2.4 では playlist に記載された曲の一括ダウンロードが可能でしたが beatsaver.com に負荷がかかるので無効にしています。**
-  - 別途 ModAssistant かゲーム内部Mod の PlaylistManager を使用してください。
-     - ModAssistant の場合
-        1. ModAssistant の [Options] 画面を開く
+  - 別途 `ModAssistant` かゲーム内部Mod の `PlaylistManager` を使用してください。
+     - `ModAssistant` の場合
+        1. `ModAssistant` の [Options] 画面を開く
         2. [Tools] の [Install Playlist] ボタンを押して json/bplist ファイルを選択  
-        少し待つと json/bplist ファイルが＜BeatSaberインストールディレクトリ＞\Playlists ディレクトリにコピーされ、playlist に含まれている曲が ＜BeatSaberインストールディレクトリ＞\Beat Saber_Data\CustomLevels ディレクトリにダウンロードされます。  
+        少し待つと json/bplist ファイルが"＜BeatSaberインストールディレクトリ＞\Playlists" ディレクトリにコピーされ、playlist に含まれている曲が "＜BeatSaberインストールディレクトリ＞\Beat Saber_Data\CustomLevels" ディレクトリにダウンロードされます。  
     　※beatsaver.com から消されてたら failed とか表示されますがそれ以外の曲はDLできているはず
 
-     - PlaylistManager の場合
-        1. ＜BeatSaberインストールディレクトリ＞\Playlists ディレクトリに json/bplist ファイルを配置
+     - `PlaylistManager` の場合
+        1. "＜BeatSaberインストールディレクトリ＞\Playlists" ディレクトリに json/bplist ファイルを配置
         2. BeatSaber を起動
-        3. ゲーム内で該当 playlist のアイコンを選択すると「DOWNLOAD」というボタンが表示されるので押して待つ
+        3. ゲーム内で該当 playlist のアイコンを選択すると[DOWNLOAD]というボタンが表示されるので押して待つ
 - **オリジナルの v1.2.x でメモリ使用量が急増することがある不具合については[既知の不具合](https://github.com/ranmd9a/beatlist/wiki#%E6%97%A2%E7%9F%A5%E3%81%AE%E4%B8%8D%E5%85%B7%E5%90%88)参照。**
 - **[Settings]画面の[Beatsaver server url] は既定値の [Beatsaver] にしてください。[BeatSaberPlus] だと動きません。**
 - **各 playlist 編集画面で [Content]欄のダウンロードボタンでダウンロードをしてもリアルタイムでは[Browser]欄には反映されません。**
-   - 反映させるためにはデータの再読み込みが必要で、CustomLevels以下に大量の曲がある場合遅くなるためリアルタイムでの反映はOFFにしています。
+   - 反映させるためにはデータの再読み込みが必要で、`Beat Saber_Data\CustomLevels`以下に大量の曲がある場合遅くなるためリアルタイムでの反映はOFFにしています。
    - いったん [My Playlists]画面に戻って開きなおせば反映されます。
 - **playlist を beatlist で編集すると、playlistTitle の英数字以外をアンダーバーに置換した文字列のファイル名に変更されます。**
-   - さらに、編集を [My Playlist] の各 playlist 編集画面で行った場合は、~~beatlist自身がファイル名を変更してるのに~~該当の playlist を見失うのでそれ以降の編集が反映されません。
+   - さらに、編集を [My Playlist] の各 playlist 編集画面で行った場合は、該当の playlist を見失う(?)のでそれ以降の編集が反映されません。
    - いったん [My Playlists]画面に戻って開きなおせば反映されます。
    - これはオリジナル版からそういう実装になっています。
 
