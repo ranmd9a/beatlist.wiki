@@ -109,7 +109,7 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
   - 「>」を押して出てくる[Beatmap information]画面は表示できません。
 
 - **v1.2.4 では playlist に記載された曲の一括ダウンロードが可能でしたが beatsaver.com に負荷がかかるので無効にしています。**
-  - 別途 `ModAssistant` かゲーム内部Mod の `PlaylistManager` を使用してください。
+  - 代わりに `ModAssistant` かゲーム内部Mod の `PlaylistManager` を使用してください。
      - `ModAssistant` の場合
         1. `ModAssistant` の [Options] 画面を開く
         2. [Tools] の [Install Playlist] ボタンを押して json/bplist ファイルを選択  
