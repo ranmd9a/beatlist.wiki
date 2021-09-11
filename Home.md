@@ -83,6 +83,10 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
 <br>
 
 ## 制限事項
+- **beatlistでプレイリストを編集するとプレイリスト内のhash以外の曲情報を削除してしまうのでご注意ください。**
+  - たとえばゲーム内で特定の難易度(Easy,Hard,ect)をハイライト表示する設定があってもbeatlistで編集すると消えます。
+- **同じく、beatlistでプレイリストを編集するとファイル名もplaylistTitleの英数字以外をアンダーバーに置換したものに、拡張子も .json に変更します。**
+  - オリジナル版がなぜそういう編集をしているのかは不明。[Beastsaber playlists]画面との兼ね合いかなとも思いますが。
 - **[Saved Beatmaps]画面で、beatsaver.com から消されていても `Beat Saber_Data\CustomLevels`ディレクトリに存在している曲は表示できるようにしたつもりですが以下の制限があります。**
   - key (bsr)の値は beatsaver.com から取得できない限りわからない情報なので表示できません。
   - 同様に beatsaver.com にしかない情報(`Up Votes`, `Down Votes`, `Rating`, `Downloads`, `Plays`, `Uploaded`) は表示できません(0 または `Invalid Date`表示)。
