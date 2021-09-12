@@ -20,6 +20,8 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
 
 <br>
 
+<details><summary>修正済み</summary><div>
+
 - ~~[Settings]画面の[Invalid beatmaps in playlists]画面や[Invalid beatmaps]画面を ESCキーで閉じるとそれ以降開かなくなることがある。~~
   - v1.2.6-beta4 で修正済み。
 - ~~[Settings]画面で[Beatsaver server url]を変更しても次回起動時に反映されていないことがある。~~
@@ -33,6 +35,8 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
     - v1.2.7 で修正済み。
 - ~~(2021/09/07)[Beatsaber Playlists]画面でダウンロードした Beastsaber の playlist を [My Playlists] 画面で編集しても反映されないことがある。~~
   - v1.2.7 で修正済み。
+
+</div></details>
 
 ### ■v1.2.7
 - **v1.2.7 以降に追加した playlist のカバー画像が jpeg の場合、png 画像に差し替えても cover画像が `data:image/png;base64,xxxx` にならず `data:image/jpeg;base64,xxxx` のままになる。**
