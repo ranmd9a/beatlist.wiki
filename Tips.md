@@ -37,6 +37,7 @@
 |:--|:--|:--|
 | Song Name/Artist/Mapper | NIGHT | 該当項目に "NIGHT" を含む曲<br>※大文字小文字の区別なし |
 | Difficulties | Easy のみ暗転 | Easy以外のいずれかの難易度を持つ曲(Easyのみの曲は表示されない) |
+| Playlists | [Not in playlists]: ON | どの playlist にも含まれていない曲 |
 | Down Votes/Up Votes/Downloads | From: 10, To: 100 | 10以上、100以下の曲 |
 | Plays | - | 現在 beatsaver.com 側で集計されておらず常に 0 なので条件指定しても無視されます。 |
 | Rating | From: 0.5, To: 0.8 | 50%以上、80%以下の曲 |
