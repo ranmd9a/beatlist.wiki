@@ -39,8 +39,9 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
 </div></details>
 
 ### ■v1.2.7
-- **v1.2.7 以降に追加した playlist のカバー画像が jpeg の場合、png 画像に差し替えても cover画像が `data:image/png;base64,xxxx` にならず `data:image/jpeg;base64,xxxx` のままになる。**
+- ~~v1.2.7 以降に追加した playlist のカバー画像が jpeg の場合、png 画像に差し替えても cover画像が `data:image/png;base64,xxxx` にならず `data:image/jpeg;base64,xxxx` のままになる。~~
   - 修正漏れ。次のバージョンで修正します。
+  - v1.2.8 で修正済み。
 
 ### ■v1.2.6-beta4
 - ~~[Beatmap Information]画面の[Refresh the data]ボタンを押しても画面に最新情報が反映されない。beta3 も同様。~~
