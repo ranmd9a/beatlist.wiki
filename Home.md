@@ -95,6 +95,7 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
 <br>
 
 ## 制限事項
+- **2021月10末頃から譜面のダウンロード数が beatsaver.com から取得できなくなったようです。[Beatmap Online via beatsaver]画面などで [Downloads]列を表示しても値は常に 0 になります。**
 - **beatlistでプレイリストを編集するとプレイリスト内のhash以外の曲情報を削除してしまうのでご注意ください。**
   - たとえばゲーム内で特定の難易度(Easy,Hard,ect)をハイライト表示する設定があってもbeatlistで編集すると消えます。
 - **同じく、beatlistでプレイリストを編集するとファイル名もplaylistTitleの英数字以外をアンダーバーに置換したものに、拡張子も .json に変更します。**
@@ -146,7 +147,6 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
    - さらに、編集を [My Playlist] の各 playlist 編集画面で行った場合は、beatlist は該当の playlist を見失う(?)のでそれ以降の編集が反映されません。
    - いったん [My Playlists]画面に戻って開きなおせば反映されます。
    - これはオリジナル版からそういう実装になっています。
-
 
 <br>
 <br>
