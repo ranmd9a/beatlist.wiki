@@ -22,7 +22,7 @@
        <img src="https://github.com/ranmd9a/beatlist/wiki/images/installation/detect-installation-directory-failed.png" alt="detect installation directory failed" width="75%"/>
      </p>
 
-   - If not displayed and the [Settings] screen is not displayed, press the gear mark at the bottom left to open the [Settings] screen and proceed to 5th section.
+   - If you do not see any of the above, press the gear mark at the bottom left to open the [Settings] screen.
 
 4. Press the folder icon on the right of [Installation path] and specify the BeatSaber installation directory.
 
