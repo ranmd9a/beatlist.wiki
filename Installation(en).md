@@ -8,12 +8,21 @@
    - Before executing `beatlist.Setup.1.x.x.exe` downloaded from a location other than the Release page, check the safety with antivirus software.
    - Of course, it is also safer to check if you download from the Release page.
 
-3. If the following screen is displayed, click the [SKIP] button.  
-   If not displayed and the [Settings] screen is not displayed, press the gear mark at the bottom left to open the [Settings] screen and proceed to 5th section.
+3. Specify the BeatSaber installation directory.
 
-    <p>
-      <img src="https://github.com/ranmd9a/beatlist/wiki/images/installation/detect-installation-directory-failed.png" alt="detect installation directory failed" width="75%"/>
-    </p>
+   - If the BeatSaber installation directory is automatically detected and the following screen is displayed, click the [SKIP] button and go to 5th section.
+
+     <p>
+       <img src="https://github.com/ranmd9a/beatlist/wiki/images/installation/detected-installation-directory.png" alt="detected installation directory" width="75%"/>
+     </p>
+
+   - If the following screen is displayed, click the [SKIP] button.  
+
+     <p>
+       <img src="https://github.com/ranmd9a/beatlist/wiki/images/installation/detect-installation-directory-failed.png" alt="detect installation directory failed" width="75%"/>
+     </p>
+
+   - If not displayed and the [Settings] screen is not displayed, press the gear mark at the bottom left to open the [Settings] screen and proceed to 5th section.
 
 4. Press the folder icon on the right of [Installation path] and specify the BeatSaber installation directory.
 

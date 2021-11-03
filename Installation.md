@@ -6,12 +6,21 @@
    - Releaseページ以外の場所からダウンロードした beatlist Setup 1.x.x.exe を実行する場合は事前にウイルス対策ソフトなどで安全性を確認してください。
    - もちろん、Releaseページからダウンロードした場合も確認いただいたほうが安全ではあります。
 
-3. 以下の画面が表示された場合は [SKIP] ボタンを押してください。  
-   表示されなかった場合、[Settings] 画面が表示されていなければ左下の歯車マークを押して [Settings] 画面を開いて 5. に進んでください。
+3. BeatSaber インストールディレクトリを指定します。
 
-    <p>
-      <img src="https://github.com/ranmd9a/beatlist/wiki/images/installation/detect-installation-directory-failed.png" alt="detect installation directory failed" width="75%"/>
-    </p>
+   - 自動的に BeatSaber インストールディレクトリが検出され以下の画面が表示された場合はいったん [SKIP] ボタンを押して 5. に進んでください。  
+
+     <p>
+       <img src="https://github.com/ranmd9a/beatlist/wiki/images/installation/detected-installation-directory.png" alt="detected installation directory" width="75%"/>
+     </p>
+
+   - 以下の画面が表示された場合は [SKIP] ボタンを押してください。  
+
+     <p>
+       <img src="https://github.com/ranmd9a/beatlist/wiki/images/installation/detect-installation-directory-failed.png" alt="detect installation directory failed" width="75%"/>
+     </p>
+
+   - 上記のいずれも表示されなかった場合、左下の歯車マークを押して [Settings] 画面を開いて 5. に進んでください。
 
 4. [Installation path]の右端にあるフォルダアイコンを押して BeatSaber のインストールディレクトリを指定してください。
 
