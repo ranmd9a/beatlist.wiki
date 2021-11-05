@@ -41,10 +41,13 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
 
 </div></details>
 
-### ■v1.2.8
-- **(2021/10/05) playlist 編集画面の [Content] 欄でページ移動したあと [My Playlists] 画面に戻り、別の playlist を選択してその playlist 編集画面を開いても、さきほどのページ移動が維持されてしまっている(1ページ目が表示されていない)ことがある。**
+### ■v1.2.8/v1.3.0
+- ~~(2021/10/05) playlist 編集画面の [Content] 欄でページ移動したあと [My Playlists] 画面に戻り、別の playlist を選択してその playlist 編集画面を開いても、さきほどのページ移動が維持されてしまっている(1ページ目が表示されていない)ことがある。~~
   - おそらく v1.2.6/v1.2.7 あたりも同様です。
-  - 次のバージョン(v1.3.1あたり)で修正します。
+  - v1.3.1 で修正済み。
+
+### ■v1.2.7 以前
+<details><summary>表示</summary><div>
 
 ### ■v1.2.7
 - ~~v1.2.7 以降に追加した playlist のカバー画像が jpeg の場合、png 画像に差し替えても cover画像が `data:image/png;base64,xxxx` にならず `data:image/jpeg;base64,xxxx` のままになる。~~
@@ -66,8 +69,6 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
 <br>
 
 ### ■v1.2.6-beta
-<details><summary>表示</summary><div>
-
 - **「Beatmap Online via beatsaver」画面で ![Search](https://github.com/ranmd9a/beatlist/wiki/images/search.png)(Search) ![Latest](https://github.com/ranmd9a/beatlist/wiki/images/latest.png)(Latest)で検索した場合、固定で 1-200件のデータが常にある想定にしている。**  
   ※beatsaver.com の仕様変更で検索結果の件数が取れなくなったため。暫定対応としてそういう挙動にしています。
   - 検索結果が何万件とあったとしても10ページ目までしか表示できません。
