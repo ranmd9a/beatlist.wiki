@@ -14,7 +14,7 @@
   - This does not affect the songs and playlists that have already been downloaded to BeatSaber.
 
 1. Uninstall beatlist.
-2. Paste `%APPDATA%\..\Local\Programs\` in the address bar of Windows Explorer and press the Enter key.
+2. Paste `%APPDATA%\..\Roaming` in the address bar of Windows Explorer and press the Enter key.
 3. If there is a beatlist directory (where the information you entered in the [Settings] screen and cache information are stored), delete it.
    - **Remove only the beatlist directory. If you have any other directories, please be careful not to delete them.**
 4. Run `beatlist.Setup.1.x.x.exe` to install it again.
