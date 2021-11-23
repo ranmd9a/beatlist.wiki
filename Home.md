@@ -151,12 +151,19 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
    - これはオリジナル版からそういう実装になっています。
 - **[Beastsaber Playlists]画面でダウンロードしたプレイリスト画像が表示されないことがあります。**
    - ダウンロードした playlist の image の値に、以下のように半角空白がついているとうまく表示されません。テキストエディタで playlist を開いて半角空白を削除してください。
-     ```json
-     {
-         "image": " data:image/jpeg;base64,/9j/4AAQ..."
-     }
-     ```
-<br>
+     - **NG**
+         ```json
+         {
+             "image": " data:image/jpeg;base64,/9j/4AAQ..."
+         }
+         ```
+
+     - **OK**
+         ```json
+         {
+             "image": "data:image/jpeg;base64,/9j/4AAQ..."
+         }
+         ```
 <br>
 
 ## オリジナル版からの ranmd9a版の変更点
