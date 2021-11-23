@@ -149,7 +149,13 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
    - さらに、編集を [My Playlist] の各 playlist 編集画面で行った場合は、beatlist は該当の playlist を見失う(?)のでそれ以降の編集が反映されません。
    - いったん [My Playlists]画面に戻って開きなおせば反映されます。
    - これはオリジナル版からそういう実装になっています。
-
+- **[Beastsaber Playlists]画面でダウンロードしたプレイリスト画像が表示されないことがあります。**
+   - ダウンロードした playlist の image の値に、以下のように半角空白がついているとうまく表示されません。テキストエディタで playlist を開いて半角空白を削除してください。
+     ```json
+     {
+         "image": " data:image/jpeg;base64,/9j/4AAQ..."
+     }
+     ```
 <br>
 <br>
 
