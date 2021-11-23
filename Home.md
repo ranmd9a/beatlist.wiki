@@ -97,11 +97,6 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
 
 ## 制限事項
 - **beatsaver.com の仕様変更により、2021年10月末頃から譜面のダウンロード数が取得できなくなったようです。[Beatmap Online via beatsaver]画面などで [Downloads]列を表示しても値は常に 0 になります。**
-- ~~beatlistでプレイリストを編集するとプレイリスト内のhash以外の曲情報を削除してしまうのでご注意ください。~~
-  - ~~たとえばゲーム内で特定の難易度(Easy,Hard,ect)をハイライト表示する設定があってもbeatlistで編集すると消えます。~~
-  - v1.3.2 で消さないように修正したつもりです。
-- **同じく、beatlistでプレイリストを編集するとファイル名もplaylistTitleの英数字以外をアンダーバーに置換したものに、拡張子も .json に変更します。**
-  - オリジナル版がなぜそういう編集をしているのかは不明。[Beastsaber playlists]画面との兼ね合いかなとも思いますが。
 - **[Saved Beatmaps]画面で、beatsaver.com から消されていても `Beat Saber_Data\CustomLevels`ディレクトリに存在している曲は表示できるようにしたつもりですが以下の制限があります。**
   - key (bsr)の値は beatsaver.com から取得できない限りわからない情報なので表示できません。
   - 同様に beatsaver.com にしかない情報(`Up Votes`, `Down Votes`, `Rating`, `Downloads`, `Plays`, `Uploaded`) は表示できません(0 または `Invalid Date`表示)。
@@ -145,10 +140,10 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
 - **各 playlist 編集画面で [Content]欄のダウンロードボタンでダウンロードをしてもリアルタイムでは[Browser]欄には反映されません。**
    - 反映させるためにはデータの再読み込みが必要で、`Beat Saber_Data\CustomLevels`以下に大量の曲がある場合遅くなるためリアルタイムでの反映はOFFにしています。
    - いったん [My Playlists]画面に戻って開きなおせば反映されます。
-- **playlist を beatlist で編集すると、playlistTitle の英数字以外をアンダーバーに置換した文字列のファイル名に変更されます。**
+- **playlist を beatlist で編集すると、playlistTitle の英数字以外をアンダーバーに置換した文字列のファイル名に、拡張子も `.json` に変更されます。**
+   - オリジナル版がなぜそういう編集をしているのかは不明。[Beastsaber playlists]画面との兼ね合いかなとも思いますが。
    - さらに、編集を [My Playlist] の各 playlist 編集画面で行った場合は、beatlist は該当の playlist を見失う(?)のでそれ以降の編集が反映されません。
    - いったん [My Playlists]画面に戻って開きなおせば反映されます。
-   - これはオリジナル版からそういう実装になっています。
 - **[Beastsaber Playlists]画面でダウンロードしたプレイリスト画像が表示されないことがあります。**
    - ダウンロードした playlist の image の値に、以下のように半角空白がついているとうまく表示されません。テキストエディタで playlist を開いて半角空白を削除してください。
      - **NG**
@@ -164,6 +159,10 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
              "image": "data:image/jpeg;base64,/9j/4AAQ..."
          }
          ```
+- ~~beatlistでプレイリストを編集するとプレイリスト内のhash以外の曲情報を削除してしまうのでご注意ください。~~
+  - ~~たとえばゲーム内で特定の難易度(Easy,Hard,ect)をハイライト表示する設定があってもbeatlistで編集すると消えます。~~
+  - v1.3.2 で消さないように修正したつもりです。
+
 <br>
 
 ## オリジナル版からの ranmd9a版の変更点
