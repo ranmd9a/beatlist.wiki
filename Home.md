@@ -166,4 +166,8 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
 <br>
 
 ## オリジナル版からの ranmd9a版の変更点
-[CHANGELOG-ja.md](https://github.com/ranmd9a/beatlist/blob/master/CHANGELOG-ja.md)参照
+
+- オリジナルの v1.2.0 から v1.2.4 ではいろいろと処理速度が遅かったので処理速度を改善しています。
+- そのほか、以下参照。
+
+    [CHANGELOG-ja.md](https://github.com/ranmd9a/beatlist/blob/master/CHANGELOG-ja.md)
