@@ -99,7 +99,7 @@
     | Accessibility | Show text in difficulty label | **OFF**/ON | On the [Saved Beatmaps] screen etc., the difficulty included in the song is displayed as Easy: Green, Normal: Blue, Hard: Yellow (orange), Expert: Red, Expert +: Purple round icon. But if this option is turned on, the letters "E", "N", "H", "X", and "+" are displayed in the round icon, respectively. |
     |  | Combined mode | **None**/Greyscale | When set to Grayscale, the difficulty icon is displayed in grayscale instead of colors such as green and blue. |
 
-# Overwrite installation
+# Upgrade
 
 - If the previously installed version is too old (e.g. v1.1.x), it may be safer to delete the previous data using the procedure described in [Troubleshooting](https://github.com/ranmd9a/beatlist/wiki/Troubleshooting) method 2 in advance.  
   In that case, follow the steps in the previous section for a new installation.
