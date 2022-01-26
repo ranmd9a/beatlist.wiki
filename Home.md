@@ -16,6 +16,7 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
      - ~~(2021/09/06) v1.2.6 でもまだ再発するようなので検討します。~~
      - (2021/09/08) ひとまず原因と思われる個所を v1.2.7 で修正しました。再々発するようならまた調査します。
   - 基本的に beatlist が固まった状態になると同時にメモリ使用量が増えるのですが、v1.2.6 と v1.2.7 でなるべく無応答になる時間は減らしたつもりです。
+  - (2022/01/26) いろいろ画面遷移しているうちにメモリ使用量が数MBずつ増えて beatlist を終了するまで減らない不具合を v1.3.6 で修正しました。
 - **(2021/09/04)初回インストールで Beatsaber インストールディレクトリを指定、[UPDATE LIBRARY]を実行したあとに `Beat Saber_Data\CustomLevels` ディレクトリや `Playlists` ディレクトリに曲や playlist を追加しても画面に反映されない。**
   - beatlist を再起動すればそれ以降反映されるようになります。
 - **Tooltip が表示された状態で画面遷移すると Tooltip が画面に残り続けることがある。**
@@ -92,6 +93,7 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
   - v1.2.5 で修正したつもりでしたがバグってました。
   - 次のバージョンで修正します。→ v1.2.6-beta2 で修正済
   - 下記制限事項も参照のこと。
+
 </div></details>
 
 <br>
@@ -125,19 +127,17 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
      </div></details>
   - 「>」を押して出てくる[Beatmap information]画面は表示できません。
 
-- **v1.2.4 では playlist に記載された曲の一括ダウンロードが可能でしたが beatsaver.com に負荷がかかるので無効にしています。**
-  - `ModAssistant` かゲーム内部Mod の `PlaylistManager` を使用してください。
-     - `ModAssistant` の場合
-        1. `ModAssistant` の [Options] 画面を開く
-        2. [Tools] の [Install Playlist] ボタンを押して json/bplist ファイルを選択  
-        少し待つと json/bplist ファイルが"＜BeatSaberインストールディレクトリ＞\Playlists" ディレクトリにコピーされ、playlist に含まれている曲が "＜BeatSaberインストールディレクトリ＞\Beat Saber_Data\CustomLevels" ディレクトリにダウンロードされます。  
+- **playlist に記載された曲のダウンロードがうまく動かない場合、`ModAssistant` かゲーム内Mod の `PlaylistManager` を使用してください。**
+  - `ModAssistant` の場合
+      1. `ModAssistant` の [Options] 画面を開く
+      2. [Tools] の [Install Playlist] ボタンを押して json/bplist ファイルを選択  
+      少し待つと json/bplist ファイルが"＜BeatSaberインストールディレクトリ＞\Playlists" ディレクトリにコピーされ、playlist に含まれている曲が "＜BeatSaberインストールディレクトリ＞\Beat Saber_Data\CustomLevels" ディレクトリにダウンロードされます。  
     　※beatsaver.com から消されてたら failed とか表示されますがそれ以外の曲はDLできているはず
 
-     - `PlaylistManager` の場合
-        1. "＜BeatSaberインストールディレクトリ＞\Playlists" ディレクトリに json/bplist ファイルを配置
-        2. BeatSaber を起動
-        3. ゲーム内で該当 playlist のアイコンを選択すると[DOWNLOAD]というボタンが表示されるので押して待つ
-- **オリジナルの v1.2.x でメモリ使用量が急増することがある不具合については[既知の不具合](https://github.com/ranmd9a/beatlist/wiki#%E6%97%A2%E7%9F%A5%E3%81%AE%E4%B8%8D%E5%85%B7%E5%90%88)参照。**
+   - `PlaylistManager` の場合
+      1. "＜BeatSaberインストールディレクトリ＞\Playlists" ディレクトリに json/bplist ファイルを配置
+      2. BeatSaber を起動
+      3. ゲーム内で該当 playlist のアイコンを選択すると[DOWNLOAD]というボタンが表示されるので押して待つ
 - **[Settings]画面の[Beatsaver server url] は既定値の [Beatsaver] にしてください。[BeatSaberPlus] だと動きません。**
 - **各 playlist 編集画面で [Content]欄のダウンロードボタンでダウンロードをしてもリアルタイムでは[Browser]欄には反映されません。**
    - 反映させるためにはデータの再読み込みが必要で、`Beat Saber_Data\CustomLevels`以下に大量の曲がある場合遅くなるためリアルタイムでの反映はOFFにしています。
@@ -157,15 +157,6 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
              "image": "data:image/jpeg;base64,/9j/4AAQ..."
          }
          ```
-- ~~beatlistでプレイリストを編集するとプレイリスト内のhash以外の曲情報を削除してしまうのでご注意ください。~~
-  - ~~たとえばゲーム内で特定の難易度(Easy,Hard,ect)をハイライト表示する設定があってもbeatlistで編集すると消えます。~~
-  - v1.3.2 で消さないように修正したつもりです。
-- ~~playlist を beatlist で編集すると、playlistTitle の英数字以外をアンダーバーに置換した文字列のファイル名に、拡張子も `.json` に変更されます。~~
-  - ~~オリジナル版がなぜそういう編集をしているのかは不明。[Beastsaber playlists]画面との兼ね合いかなとも思いますが。~~
-  - ~~さらに、編集を [My Playlist] の各 playlist 編集画面で行った場合は、beatlist は該当の playlist を見失う(?)のでそれ以降の編集が反映されません。~~
-  - ~~いったん [My Playlists]画面に戻って開きなおせば反映されます。~~
-  - v1.3.3 でファイル名を変更しないように(既存のファイル名を維持するように)修正済。
-
 
 <br>
 
