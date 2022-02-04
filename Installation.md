@@ -1,6 +1,6 @@
 # 新規インストール
 
-1. [Release](https://github.com/ranmd9a/beatlist/releases) ページから 最新の beatlist Setup 1.x.x.exe をダウンロードし実行します。
+1. [Release](https://github.com/ranmd9a/beatlist/releases/latest) ページから 最新の beatlist Setup 1.x.x.exe をダウンロードし実行します。
 2. 「Windows によって PC が保護されました」という警告メッセージが出る場合は [詳細情報] をクリックして[実行]ボタンを押してください。
 
    - Releaseページ以外の場所からダウンロードした beatlist Setup 1.x.x.exe を実行する場合は事前にウイルス対策ソフトなどで安全性を確認してください。
