@@ -2,7 +2,7 @@
 
 # New installation
 
-1. Download and run the latest `beatlist.Setup.1.x.x.exe` from the [Release](https://github.com/ranmd9a/beatlist/releases) page.
+1. Download and run the latest `beatlist.Setup.1.x.x.exe` from the [Release](https://github.com/ranmd9a/beatlist/releases/latest) page.
 2. If you get a warning message that "Windows protected your PC", click "More info" and then click the "Run anyway" button.
 
    - Before executing `beatlist.Setup.1.x.x.exe` downloaded from a location other than the Release page, check the safety with antivirus software.
