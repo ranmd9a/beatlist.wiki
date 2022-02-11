@@ -92,7 +92,7 @@
     |  | Discord Rich Presence | **OFF**/ON | discord の Rich Presence 機能を使用して現在 beatlist を使用していることを通知します。<br>※たとえばゲームをプレイしているときにdiscordの自分のアイコンの下に「xx をプレイ中です」のような文言を出す機能<br>**v1.2.6-beta3 で既定値を OFF に変更しました。** ranmd9a自身は使ったことないので今も動くか不明。 |
     | Playlists | Playlist export format | Json | 新しく playlist を作成した時の拡張子。現状 json しか選択できません。 |
     |  | Indent | None/**Space (2)**/Space (4)/Tab | **v1.3.2以降**<br>playlist を作成・保存した時のインデントの種類を指定します。<br>`Space (2)` は半角空白2個、`Space (4)` は半角空白4個、`Tab` は TAB をインデントに使用します。`None`を指定した場合はインデントも改行もしません。 |
-    |  | Disable playlist folder management | **OFF**/ON | **v1.3.7以降**<br>`Playlists` フォルダのサブフォルダにある playlist を beatlist に表示しないようにするかどうかを指定します。<br>オンにするとサブフォルダにある playlist は表示されません。<br>BeatSaber の Playlist Manager プラグインでフォルダ管理を無効化している場合、beatlist でサブフォルダに playlist を作成しても BeatSaber側には表示されません。 |
+    |  | Disable playlist folder management | **OFF**/ON | **v1.3.7以降**<br>`Playlists` フォルダのサブフォルダにある playlist を beatlist に表示しないようにするかどうかを指定します。<br>オンにするとサブフォルダにある playlist は表示されません。<br>なお、BeatSaber の Playlist Manager プラグインでフォルダ管理を無効化している場合、beatlist でサブフォルダに playlist を作成しても BeatSaber側には表示されません。 |
     | Beatsaver | Beatsaver server url | **Beatsaver (https://beatsaver.com/api)**<br>BeatSaberPlus (https://maps.beatsaberplus.com/api/) | 曲の情報を取得するためのサーバー。<br>**既定値の Beatsaver のままにしておいてください。BeatSaberPlusだと動きません。** |
     | URI | Enable one click open | **OFF**/ON | ブラウザなどで beatsaver.com を開いたときに表示されている `One-Click`ボタンを押したときに beatlist で該当の曲を開く([Beatmap Information]画面を開く)ように設定します。<br>**ModAssistant の [Options]画面で[Enable OneClick Installs]を有効にしている場合は、競合するのでOFFにしてください。** |
     |  | Automatic URI download | **OFF**/ON| [Enable one click open]がONの状態でこの項目を ON にすると[Beatmap Information]画面を開いたあとダウンロードも実行します。 |
