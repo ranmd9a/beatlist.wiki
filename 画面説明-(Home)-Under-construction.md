@@ -1,6 +1,6 @@
 # [Home] 画面・画面移動ボタン
 
-# [Home] 画面
+## [Home] 画面
 - 起動時に表示される画面です。
 
    <p>
@@ -23,7 +23,7 @@
   | ボタン | 説明 |
   |---|---|
   | [Home] | 上述の [Home] 画面に移動します。 |
-  | [Beatmaps] | サブメニューが表示されます。 |
+  | [Beatmaps] | サブメニューが表示されます。<br><img src="https://github.com/ranmd9a/beatlist/wiki/images/screen/sidebar_beatmaps.png" alt="Side bar" width="15%"/> |
   | [Playlists] | サブメニューが表示されます。 |
   | [Scanner] | カスタム曲と playlist を再スキャンするダイアログを表示します。[Settings] 画面の [UPDATE LIBRARY] ボタンを押した時に行われる処理と同じです。 |
   | [Downloads] | [Downloads] 画面に移動します。ダウンロード中、ダウンロード済みの曲を表示します。<br>※beatlist を終了すると履歴は消去されます。 |
