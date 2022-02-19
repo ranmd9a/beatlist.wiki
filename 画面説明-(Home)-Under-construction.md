@@ -1,0 +1,30 @@
+# [Home] 画面・画面移動ボタン
+
+## [Home] 画面
+- 起動時に表示される画面です。
+
+   <p>
+     <img src="https://github.com/ranmd9a/beatlist/wiki/images/screen/home.png" alt="Home" width="75%"/>
+   </p>
+
+  | 番号 | 説明 |
+  |---|---|
+  | ① | 現在のバージョン番号が表示されます。 |
+  | ② | 変更履歴が表示されています。 |
+  | ③ | github の beatlist のページ (https://github.com/ranmd9a/beatlist)[https://github.com/ranmd9a/beatlist] をブラウザで開きます。
+
+## 画面移動ボタン
+- 画面左に並んでいるボタンを押すとほかの画面に移動します。
+
+   <p>
+     <img src="https://github.com/ranmd9a/beatlist/wiki/images/screen/sidebar.drawio.png" alt="Side bar" width="15%"/>
+   </p>
+
+  | ボタン | 説明 |
+  |---|---|
+  | [Home] | 上述の [Home] 画面に移動します。 |
+  | [Beatmaps] | サブメニューが表示されます。<br><img src="https://github.com/ranmd9a/beatlist/wiki/images/screen/sidebar_beatmaps.png" alt="Side bar" width="15%"/> |
+  | [Playlists] | サブメニューが表示されます。 |
+  | [Scanner] | カスタム曲と playlist を再スキャンするダイアログを表示します。[Settings] 画面の [UPDATE LIBRARY] ボタンを押した時に行われる処理と同じです。 |
+  | [Downloads] | [Downloads] 画面に移動します。ダウンロード中、ダウンロード済みの曲を表示します。<br>※beatlist を終了すると履歴は消去されます。 |
+  | [Settings] | [Settings] 画面に移動します。初回インストール時に表示される画面で、各種設定を行います。<br>詳細は(インストール手順)[https://github.com/ranmd9a/beatlist/wiki/Installation]を参照してください。 |
