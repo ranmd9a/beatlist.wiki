@@ -17,7 +17,7 @@
 - 画面左に並んでいるボタンを押すとほかの画面に移動します。
 
    <p>
-     <img src="https://github.com/ranmd9a/beatlist/wiki/images/screen/sidebar.drawio.png" alt="Side bar" width="15%"/>
+     <img src="https://github.com/ranmd9a/beatlist/wiki/images/screen/sidebar.drawio.png" alt="Side bar" width="20%"/>
    </p>
 
   | ボタン | 説明 |
