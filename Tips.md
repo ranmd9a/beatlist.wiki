@@ -28,7 +28,7 @@
 
 | ボタン/アイコン | 名前(仮称) | 説明 |
 |:-:|:--|:--|
-| <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/filter_icon.png" alt="filter" width="24px"/></p> | Filter ボタン | 表示されている列のフィルター条件を指定します。<br>検索ボックスでの条件とは別に絞り込むことができます。<br>注) beatsaver.comから削除された曲は「Key, Up Votes, Down Votes, Rating, Downloads, Uploaded」での絞り込みでは常に抽出されます。 |
+| <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/filter_icon.png" alt="filter" width="24px"/></p> | Filter ボタン | 表示されている列のフィルター条件を指定します。<br>検索ボックスでの条件とは別に絞り込むことができます。<br>**※検索ボックスに文字を入力していると反映されません。**<br>注) beatsaver.comから削除された曲は「Key, Up Votes, Down Votes, Rating, Downloads, Uploaded」での絞り込みでは常に抽出されます。 |
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/rows_per_page.png" alt="rows per page" width="162px" /></p> | 1ページあたりの行数 | 1ページあたりの表示行数を選択します。<br>5, 10, 15, 20, 25, 50, 100, all が選択可能ですが all は曲が大量にある場合、色々遅くなります。 |
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/pagination.png" alt="pagination" width="224px" /></p> | ページ表示およびページ移動ボタン | 現在表示している曲の行番号と総曲数の表示、およびページ移動用のボタンです。<br>ボタンは順に、先頭に移動、前のページに移動、次のページに移動、最後に移動、です。 |
 
