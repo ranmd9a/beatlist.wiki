@@ -9,7 +9,7 @@
 | ボタン/アイコン | 名前(仮称) | 説明 |
 |:-:|:--|:--|
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/headers_selection.png" alt="headers selection" width="461px" /></p> | - | テーブルに表示する列を選択します。|
-| <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/refresh_icon.png" alt="refresh" width="24px"/></p> | Refresh ボタン | テーブルの内容を再取得します。<br>このボタンを押しても表示されない場合は[Settings]画面から[UPDATE LIBRARY]を実行してください。 |
+| <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/refresh_icon.png" alt="refresh" width="24px"/></p> | Refresh ボタン | テーブルの内容を再取得します。<br>v1.3.8以降ではダウンロード日時も再取得します。<br>このボタンを押しても表示されない場合は[Settings]画面から[UPDATE LIBRARY]を実行してください。 |
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/search_box.png" alt="search box" width="208px"/></p> | 検索ボックス | 表示されている曲の検索条件を入力します。 |
 
 ## テーブル
@@ -37,12 +37,13 @@
 |:--|:--|:--|
 | Song Name/Artist/Mapper | NIGHT | 該当項目に "NIGHT" を含む曲<br>※大文字小文字の区別なし |
 | Difficulties | Easy のみ暗転 | Easy以外のいずれかの難易度を持つ曲(Easyのみの曲は表示されない) |
+| Download Date (v1.3.8以降)| From: 2022-04-07,<br>To: 2022-04-07 | 現地時間で 2022/04/07 0:00 から 23:59 までにダウンロードした譜面 |
 | Playlists | [Not in playlists]: ON | どの playlist にも含まれていない曲 |
 | Down Votes/Up Votes| From: 10, To: 100 | 10以上、100以下の曲 |
 | Downloads | - | 2021年10月末あたりから beatsaver.com の応答が常に 0 になったので絞り込みは無意味です。 |
 | Plays | - | 現在 beatsaver.com 側で集計されておらず常に 0 なので条件指定しても無視されます。 |
 | Rating | From: 0.5, To: 0.8 | 50%以上、80%以下の曲 |
-| Uploaded | From: 2021/02/01,<br>To: 2021/02/28 | 2021/02/01 0:00 (GMT) から 2021/02/28 0:00 (GMT) までにアップロードされた曲(※2021/02/28 23:59までではない)。<br>※各曲の Uploaded に表示されている日付は現地時間に変換されていますが、絞り込みはGMTで行っている模様。<br>なので「From: 2021/04/01, To: 2021/04/02」だと抽出される曲は日本時間なら 2021/03/31 15:00 から 2021/04/01 15:00 までにアップロードされた曲になります。 |
+| Uploaded | From: 2021-02-01,<br>To: 2021-02-28 | ■v1.3.7以前<br>2021/02/01 0:00 (GMT) から 2021/02/28 0:00 (GMT) までにアップロードされた曲<br>(※2021/02/28 23:59までではない)。<br>※各曲の Uploaded に表示されている日付は現地時間に変換されていますが、絞り込みはGMTで行っている模様。<br>なので「From: 2021/04/01, To: 2021/04/02」だと抽出される曲は日本時間なら 2021/03/31 15:00 から 2021/04/01 15:00 までにアップロードされた曲になります。<br>■v1.3.8以降<br>2021/02/01 0:00(現地時間)から 2021/02/28 23:59(現地時間) までにアップロードされた曲 |
 | Key, Hash | 2b | 該当項目に "2b" を含む曲<br>※大文字小文字の区別なし |
 
 # ■ Beatmap Online via Beatsaver
