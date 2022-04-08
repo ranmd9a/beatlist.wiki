@@ -63,7 +63,8 @@
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/search_by_hash_icon.png" width="28px"/></p> | 検索(Hash) | 検索ボックスに入力したHashの値で検索します。<br>※完全一致 |
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/search_filter_icon.png" width="28px"/></p> | フィルター条件 | フィルター条件を指定するダイアログを表示します。白色表示のときは無効、緑色表示のときは有効です。<br>※検索(Key)、検索(Hash)での検索時は無効 |
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/images/tips/search_filter_dialog.png" width="170px"/></p> | フィルター条件指定ダイアログ | フィルター条件を指定します。<br><br>**Ranked**: ON にするとランク曲のみ抽出されます。<br>**Full Spread**: ON にすると Easy から Expert+ まですべての難易度が揃っている曲のみ抽出されます。<br>**Chroma, Noodle, Mapping Extensions, Cinema**: ON にするとそれぞれ対応するプラグインを使用している曲のみ表示されます。<br>[Chroma](https://github.com/Aeroluna/Heck)<br>[Noodle Extensions](https://github.com/Aeroluna/Heck)<br>[Mapping Extensions](https://github.com/Kylemc1413/MappingExtensions)<br>[Cinema](https://github.com/Kevga/BeatSaberCinema) |
-| <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/search_box.png" alt="search box" width="208px"/></p> | 検索ボックス | 表示されている曲の検索条件を入力します。 |
+| <p><img src="https://github.com/ranmd9a/beatlist/wiki/images/tips/nps_filter_dialog.png" width="170px"/></p> | NPS条件指定ダイアログ | NPS (Notes per seconds, 秒間何件ノーツが飛んでくるか) でのフィルター条件を指定します。 |
+| <p><img src="https://github.com/ranmd9a/beatlist/wiki/images/tips/uploaded_filter_dialog.png" width="170px"/></p> | アップロード日時条件指定ダイアログ | 譜面がアップロードされた日時でのフィルター条件を指定します。 |
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/headers_selection.png" alt="headers selection" width="461px" /></p> | - | テーブルに表示する列を選択します。|
 
 ## テーブル
