@@ -18,7 +18,7 @@
 |:-:|:--|:--|
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/trash_icon.png" alt="trash" width="24px"/></p> | 削除ボタン | 表示されている曲を CustomLevels ディレクトリから削除します。 |
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/add_playlists_icon.png" alt="add playlists to" width="24px"/></p> | プレイリスト追加/削除ボタン | 表示されている曲を playlist に追加、または playlist から削除するためのダイアログを開きます。 |
-| <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/copy_bsr_icon.png" alt="copy bsr" width="24px"/></p> | BSRコピーボタン | twitch などで配信者のかたにプレイ曲をリクエストする際の BSR をクリップボードにコピーします。 |
+| (～v1.3.7)<br><p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/copy_bsr_icon.png" alt="copy bsr" width="24px"/></p>(v1.3.8～)<br><p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/twitch_icon.png" alt="copy bsr" width="24px"/></p> | BSRコピーボタン | twitch などで配信者のかたにプレイ曲をリクエストする際の BSR をクリップボードにコピーします。 |
 
 ## フッター
 
@@ -74,5 +74,5 @@
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/trash_icon.png" alt="trash" width="28px"/></p> | 削除ボタン | 表示されている曲を CustomLevels ディレクトリから削除します。 |
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/download_icon.png" alt="download" width="28px"/></p> | ダウンロードボタン | 表示されている曲を CustomLevels ディレクトリにダウンロードします。 |
 | <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/preview_icon.png" alt="preview" width="28px"/></p> | プレビューボタン | 表示されている曲をプレビューするウェブサイトを開きます。 |
-| <p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/copy_bsr_icon.png" alt="copy bsr" width="28px"/></p> | BSRコピーボタン | twitch などで配信者のかたにプレイ曲をリクエストする際の BSR をクリップボードにコピーします。 |
+| (～v1.3.7)<br><p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/copy_bsr_icon.png" alt="copy bsr" width="24px"/></p>(v1.3.8～)<br><p><img src="https://github.com/ranmd9a/beatlist/wiki/icons/twitch_icon.png" alt="copy bsr" width="24px"/></p> | BSRコピーボタン | twitch などで配信者のかたにプレイ曲をリクエストする際の BSR をクリップボードにコピーします。 |
 
