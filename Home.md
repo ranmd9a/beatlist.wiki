@@ -100,10 +100,11 @@ BeatSaber のプレイリストを管理するための Windows アプリケー�
 <br>
 
 ## 制限事項
-- **beatsaver.com の仕様変更により、2021年10月末頃から譜面のダウンロード数が取得できなくなったようです。[Beatmap Online via beatsaver]画面などで [Downloads]列を表示しても値は常に 0 になります。**
 - **[Saved Beatmaps]画面で、beatsaver.com から消されていても `Beat Saber_Data\CustomLevels`ディレクトリに存在している曲は表示できるようにしたつもりですが以下の制限があります。**
   - key (bsr)の値は beatsaver.com から取得できない限りわからない情報なので表示できません。
-  - 同様に beatsaver.com にしかない情報(`Up Votes`, `Down Votes`, `Rating`, `Downloads`, `Plays`, `Uploaded`) は表示できません(0 または `Invalid Date`表示)。
+  - 同様に beatsaver.com にしかない情報(`Up Votes`, `Down Votes`, `Rating`, `Uploaded`) は表示できません(0 または `Invalid Date`表示)。
+  - `Song Length` も曲情報(info.dat) に含まれていないため表示できません。
+    - 音声ファイルを読み込んで解析すればできるとは思いますが画面表示が遅くなるので...
   - 「>」を押して出てくる [Beatmap information] 画面は表示できません。
 - **[My Playlists]画面で、beatsaver.com から消されていても `Beat Saber_Data\CustomLevels` ディレクトリに存在している曲は表示できるようにしたつもりですが以下の制限があります。(v1.2.6-beta2 以降)**
   - 曲の指定に hash でなく key を指定している playlist では、`Beat Saber_Data\CustomLevels` ディレクトリに存在していても削除された曲の表示はできません。  
